@@ -603,10 +603,10 @@
  <desc>ABCNewsLive1.us@SD</desc>
  </programme>
  <channel id="ABCNewsLive2.us@SD">
- <display-name>ABC News Live 2 (720p) (eng1)  (English) (News)</display-name>
+ <display-name>ABC News Live 2 (1080p) (eng1)  (English) (News)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ABCNewsLive2.us@SD">
- <title>ABC News Live 2 (720p) (eng1)  (English) (News)</title>
+ <title>ABC News Live 2 (1080p) (eng1)  (English) (News)</title>
  <desc>ABCNewsLive2.us@SD</desc>
  </programme>
  <channel id="ABCNewsLive3.us@SD">
@@ -5971,6 +5971,13 @@
  <title>Disney Channel (United States) (720p) (eng4)  (English) (Kids)</title>
  <desc>DisneyChannel.us@East</desc>
  </programme>
+ <channel id="DisneyChannelEMEA.uk@SD">
+ <display-name>Disney Channel EMEA (576p) (eng4)  (English) (Kids)</display-name>
+ </channel>
+ <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="DisneyChannelEMEA.uk@SD">
+ <title>Disney Channel EMEA (576p) (eng4)  (English) (Kids)</title>
+ <desc>DisneyChannelEMEA.uk@SD</desc>
+ </programme>
  <channel id="DisneyJunior.ro@SD">
  <display-name>Disney Junior (Romania) (576i) (eng4)  (English) (Kids)</display-name>
  </channel>
@@ -6208,13 +6215,6 @@
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="DoraTV.us@CA">
  <title>Dora TV (eng4)  (English) (Kids)</title>
  <desc>DoraTV.us@CA</desc>
- </programme>
- <channel id="Doraemon.us@SD">
- <display-name>Doraemon (720p) (eng4)  (English) (Animation) (Kids)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="Doraemon.us@SD">
- <title>Doraemon (720p) (eng4)  (English) (Animation) (Kids)</title>
- <desc>Doraemon.us@SD</desc>
  </programme>
  <channel id="DoveChannel.us@SD">
  <display-name>Dove Channel (1080p) (eng4)  (English) (Family)</display-name>
@@ -19670,13 +19670,6 @@
  <title>Viasat Kino (Romania) (576i) (eng12)  (English) (Movies)</title>
  <desc>ViasatKino.ro@SD</desc>
  </programme>
- <channel id="ViasatKino.ua@SD">
- <display-name>Viasat Kino (Ukraine) (576p) (eng12)  (English) (Movies)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ViasatKino.ua@SD">
- <title>Viasat Kino (Ukraine) (576p) (eng12)  (English) (Movies)</title>
- <desc>ViasatKino.ua@SD</desc>
- </programme>
  <channel id="ViasatKino.ua@Balkan">
  <display-name>Viasat Kino (Ukraine) Balkan (1080p) (eng12)  (English) (Movies)</display-name>
  </channel>
@@ -19684,39 +19677,25 @@
  <title>Viasat Kino (Ukraine) Balkan (1080p) (eng12)  (English) (Movies)</title>
  <desc>ViasatKino.ua@Balkan</desc>
  </programme>
- <channel id="ViasatKinoAction.ua@SD">
- <display-name>Viasat Kino Action (576p) (eng12)  (English) (Movies)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ViasatKinoAction.ua@SD">
- <title>Viasat Kino Action (576p) (eng12)  (English) (Movies)</title>
- <desc>ViasatKinoAction.ua@SD</desc>
- </programme>
- <channel id="ViasatKinoComedy.ua@SD">
- <display-name>Viasat Kino Comedy (eng12)  (English) (Comedy) (Movies)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ViasatKinoComedy.ua@SD">
- <title>Viasat Kino Comedy (eng12)  (English) (Comedy) (Movies)</title>
- <desc>ViasatKinoComedy.ua@SD</desc>
- </programme>
  <channel id="VICETV.us@SD">
- <display-name>VICE TV (1080p) (eng13)  (English) (Undefined)</display-name>
+ <display-name>VICE TV (1080p) (eng12)  (English) (Undefined)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="VICETV.us@SD">
- <title>VICE TV (1080p) (eng13)  (English) (Undefined)</title>
+ <title>VICE TV (1080p) (eng12)  (English) (Undefined)</title>
  <desc>VICETV.us@SD</desc>
  </programme>
  <channel id="VideoMixTV.us@SD">
- <display-name>Video Mix TV (1080p) (eng13)  (English) (Music)</display-name>
+ <display-name>Video Mix TV (1080p) (eng12)  (English) (Music)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="VideoMixTV.us@SD">
- <title>Video Mix TV (1080p) (eng13)  (English) (Music)</title>
+ <title>Video Mix TV (1080p) (eng12)  (English) (Music)</title>
  <desc>VideoMixTV.us@SD</desc>
  </programme>
  <channel id="VietnamToday.vn@HD">
- <display-name>Vietnam Today (1080p) (eng13)  (English) (Undefined)</display-name>
+ <display-name>Vietnam Today (1080p) (eng12)  (English) (Undefined)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="VietnamToday.vn@HD">
- <title>Vietnam Today (1080p) (eng13)  (English) (Undefined)</title>
+ <title>Vietnam Today (1080p) (eng12)  (English) (Undefined)</title>
  <desc>VietnamToday.vn@HD</desc>
  </programme>
  <channel id="VIPTV.aw@SD">
@@ -26986,11 +26965,25 @@
  <desc>MoldovaTV.md@SD</desc>
  </programme>
  <channel id="MoozDance.ro@HD">
- <display-name>Mooz Dance HD (1080i) [Geo-blocked] (ron1)  (Romanian) (Music)</display-name>
+ <display-name>Mooz Dance HD (ron1)  (Romanian) (Music)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="MoozDance.ro@HD">
- <title>Mooz Dance HD (1080i) [Geo-blocked] (ron1)  (Romanian) (Music)</title>
+ <title>Mooz Dance HD (ron1)  (Romanian) (Music)</title>
  <desc>MoozDance.ro@HD</desc>
+ </programme>
+ <channel id="MoozHits.ro@SD">
+ <display-name>Mooz Hits (ron1)  (Romanian) (Music)</display-name>
+ </channel>
+ <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="MoozHits.ro@SD">
+ <title>Mooz Hits (ron1)  (Romanian) (Music)</title>
+ <desc>MoozHits.ro@SD</desc>
+ </programme>
+ <channel id="MoozRo.ro@SD">
+ <display-name>Mooz Ro! (ron1)  (Romanian) (Music)</display-name>
+ </channel>
+ <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="MoozRo.ro@SD">
+ <title>Mooz Ro! (ron1)  (Romanian) (Music)</title>
+ <desc>MoozRo.ro@SD</desc>
  </programme>
  <channel id="MuscelTV.ro@SD">
  <display-name>Muscel TV (720p) (ron1)  (Romanian) (General)</display-name>
@@ -27322,17 +27315,17 @@
  <desc>RadioRomaniaAntenaSatelor.ro@720p</desc>
  </programme>
  <channel id="RadioRomaniaIasi.ro@SD">
- <display-name>Radio Romania Iasi (576i) [Not 24/7] (ron1)  (Romanian) (General) (Music)</display-name>
+ <display-name>Radio Romania Iasi (576p) (ron1)  (Romanian) (General) (Music)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="RadioRomaniaIasi.ro@SD">
- <title>Radio Romania Iasi (576i) [Not 24/7] (ron1)  (Romanian) (General) (Music)</title>
+ <title>Radio Romania Iasi (576p) (ron1)  (Romanian) (General) (Music)</title>
  <desc>RadioRomaniaIasi.ro@SD</desc>
  </programme>
  <channel id="RadioRomaniaOlteniaCraiova.ro@SD">
- <display-name>Radio Romania Oltenia-Craiova (576p) [Not 24/7] (ron1)  (Romanian) (General) (Music)</display-name>
+ <display-name>Radio Romania Oltenia-Craiova (576p) (ron1)  (Romanian) (General) (Music)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="RadioRomaniaOlteniaCraiova.ro@SD">
- <title>Radio Romania Oltenia-Craiova (576p) [Not 24/7] (ron1)  (Romanian) (General) (Music)</title>
+ <title>Radio Romania Oltenia-Craiova (576p) (ron1)  (Romanian) (General) (Music)</title>
  <desc>RadioRomaniaOlteniaCraiova.ro@SD</desc>
  </programme>
  <channel id="RadioRomaniaResita.ro@SD">
@@ -27455,10 +27448,10 @@
  <desc>SensTV.ro@SD</desc>
  </programme>
  <channel id="ShopOnTV.ro@SD">
- <display-name>Shop On TV (576i) [Geo-blocked] (ron1)  (Romanian) (Shop)</display-name>
+ <display-name>Shop On TV [Geo-blocked] (ron1)  (Romanian) (Shop)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ShopOnTV.ro@SD">
- <title>Shop On TV (576i) [Geo-blocked] (ron1)  (Romanian) (Shop)</title>
+ <title>Shop On TV [Geo-blocked] (ron1)  (Romanian) (Shop)</title>
  <desc>ShopOnTV.ro@SD</desc>
  </programme>
  <channel id="SkyShowtime1.ro@HD">
@@ -27749,17 +27742,17 @@
  <desc>TVRFolclor.ro@SD</desc>
  </programme>
  <channel id="TVRIasi.ro@SD">
- <display-name>TVR Iasi (1440p) (ron1)  (Romanian) (General)</display-name>
+ <display-name>TVR Iasi (1440p) (ron2)  (Romanian) (General)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="TVRIasi.ro@SD">
- <title>TVR Iasi (1440p) (ron1)  (Romanian) (General)</title>
+ <title>TVR Iasi (1440p) (ron2)  (Romanian) (General)</title>
  <desc>TVRIasi.ro@SD</desc>
  </programme>
  <channel id="TVRInfo.ro@SD">
- <display-name>TVR Info (1440p) (ron1)  (Romanian) (News)</display-name>
+ <display-name>TVR Info (1440p) (ron2)  (Romanian) (News)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="TVRInfo.ro@SD">
- <title>TVR Info (1440p) (ron1)  (Romanian) (News)</title>
+ <title>TVR Info (1440p) (ron2)  (Romanian) (News)</title>
  <desc>TVRInfo.ro@SD</desc>
  </programme>
  <channel id="TVRInternational.ro@SD">
@@ -27852,13 +27845,6 @@
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ViasatKino.ro@SD">
  <title>Viasat Kino (Romania) (576i) (ron2)  (Romanian) (Movies)</title>
  <desc>ViasatKino.ro@SD</desc>
- </programme>
- <channel id="ViasatKino.ua@Romania">
- <display-name>Viasat Kino (Ukraine) Romania (ron2)  (Romanian) (Movies)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ViasatKino.ua@Romania">
- <title>Viasat Kino (Ukraine) Romania (ron2)  (Romanian) (Movies)</title>
- <desc>ViasatKino.ua@Romania</desc>
  </programme>
  <channel id="ViasatNature.ro@SD">
  <display-name>Viasat Nature (Romania) (576i) (ron2)  (Romanian) (Documentary)</display-name>
@@ -32907,13 +32893,6 @@
  <title>Docevision (720p) (spa4)  (Spanish) (General)</title>
  <desc>Docevision.cl@SD</desc>
  </programme>
- <channel id="Doraemon.us@SD">
- <display-name>Doraemon (720p) (spa4)  (Spanish) (Animation) (Kids)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="Doraemon.us@SD">
- <title>Doraemon (720p) (spa4)  (Spanish) (Animation) (Kids)</title>
- <desc>Doraemon.us@SD</desc>
- </programme>
  <channel id="DreamWorksChannelLatinAmerica.us@Panregional">
  <display-name>DreamWorks Channel Latin America (1080p) (spa4)  (Spanish) (Animation)</display-name>
  </channel>
@@ -34420,10 +34399,10 @@
  <desc>GSGTV.sv@SD</desc>
  </programme>
  <channel id="GTV.gt@SD">
- <display-name>GTV (Guatemala) (768p) [Not 24/7] (spa5)  (Spanish) (Entertainment)</display-name>
+ <display-name>GTV (Guatemala) (768p) [Not 24/7] (spa4)  (Spanish) (Entertainment)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="GTV.gt@SD">
- <title>GTV (Guatemala) (768p) [Not 24/7] (spa5)  (Spanish) (Entertainment)</title>
+ <title>GTV (Guatemala) (768p) [Not 24/7] (spa4)  (Spanish) (Entertainment)</title>
  <desc>GTV.gt@SD</desc>
  </programme>
  <channel id="GuadaTV.es@SD">
@@ -35972,6 +35951,13 @@
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="MaestratTV.es@SD">
  <title>Maestrat TV (1080p) (spa5)  (Spanish) (General)</title>
  <desc>MaestratTV.es@SD</desc>
+ </programme>
+ <channel id="MagicaTv.ec@SD">
+ <display-name>Magica Tv (1080p) (spa5)  (Spanish) (Entertainment)</display-name>
+ </channel>
+ <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="MagicaTv.ec@SD">
+ <title>Magica Tv (1080p) (spa5)  (Spanish) (Entertainment)</title>
+ <desc>MagicaTv.ec@SD</desc>
  </programme>
  <channel id="MaimonTVCanal3.do@SD">
  <display-name>Maimon TV Canal 3 (720p) [Not 24/7] (spa5)  (Spanish) (Music)</display-name>
@@ -48902,13 +48888,6 @@
  <title>L'altro Corriere TV (720p) (ita1)  (Italian) (News)</title>
  <desc>LaltroCorriereTV.it@SD</desc>
  </programme>
- <channel id="La5.it@SD">
- <display-name>La5 [Geo-blocked] (ita1)  (Italian) (Entertainment)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="La5.it@SD">
- <title>La5 [Geo-blocked] (ita1)  (Italian) (Entertainment)</title>
- <desc>La5.it@SD</desc>
- </programme>
  <channel id="LA7.it@HD">
  <display-name>LA7 HD (1080p) (ita1)  (Italian) (General)</display-name>
  </channel>
@@ -49792,10 +49771,10 @@
  <desc>ReteTVItalia.it@SD</desc>
  </programme>
  <channel id="Retemia.it@SD">
- <display-name>Retemia (720p) [Not 24/7] (ita2)  (Italian) (Undefined)</display-name>
+ <display-name>Retemia (720p) [Not 24/7] (ita1)  (Italian) (Undefined)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="Retemia.it@SD">
- <title>Retemia (720p) [Not 24/7] (ita2)  (Italian) (Undefined)</title>
+ <title>Retemia (720p) [Not 24/7] (ita1)  (Italian) (Undefined)</title>
  <desc>Retemia.it@SD</desc>
  </programme>
  <channel id="Reteveneta.it@SD">
@@ -50834,6 +50813,13 @@
  <title>Afroturk TV (1080p) (fra1)  (French) (General)</title>
  <desc>AfroturkTV.tr@SD</desc>
  </programme>
+ <channel id="AirConnectTV.fr@SD">
+ <display-name>Air Connect TV (576p) (fra1)  (French) (Music)</display-name>
+ </channel>
+ <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="AirConnectTV.fr@SD">
+ <title>Air Connect TV (576p) (fra1)  (French) (Music)</title>
+ <desc>AirConnectTV.fr@SD</desc>
+ </programme>
  <channel id="AL24News.dz@SD">
  <display-name>AL24 News (fra1)  (French) (News)</display-name>
  </channel>
@@ -51253,6 +51239,13 @@
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="Carac5.ch@SD">
  <title>Carac 5 (1080p) (fra1)  (French) (Entertainment)</title>
  <desc>Carac5.ch@SD</desc>
+ </programme>
+ <channel id="CaviTV.gn@SD">
+ <display-name>Cavi TV (1080p) (fra1)  (French) (General)</display-name>
+ </channel>
+ <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="CaviTV.gn@SD">
+ <title>Cavi TV (1080p) (fra1)  (French) (General)</title>
+ <desc>CaviTV.gn@SD</desc>
  </programme>
  <channel id="CGTNFrench.cn@SD">
  <display-name>CGTN French (1080p) (fra1)  (French) (News)</display-name>
@@ -51877,6 +51870,13 @@
  <title>Generations TV (576p) (fra1)  (French) (Undefined)</title>
  <desc>GenerationsTV.fr@SD</desc>
  </programme>
+ <channel id="GMDTV.gn@SD">
+ <display-name>GMD TV (1080p) (fra1)  (French) (General)</display-name>
+ </channel>
+ <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="GMDTV.gn@SD">
+ <title>GMD TV (1080p) (fra1)  (French) (General)</title>
+ <desc>GMDTV.gn@SD</desc>
+ </programme>
  <channel id="GMSTV.sn@SD">
  <display-name>GMS TV (1080p) (fra1)  (French) (General)</display-name>
  </channel>
@@ -51911,6 +51911,13 @@
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="GuideLoveTV.ci@SD">
  <title>Guide Love TV (720p) (fra1)  (French) (Lifestyle)</title>
  <desc>GuideLoveTV.ci@SD</desc>
+ </programme>
+ <channel id="GuineeTV1.gn@SD">
+ <display-name>Guinee TV1 (1080p) (fra1)  (French) (Entertainment)</display-name>
+ </channel>
+ <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="GuineeTV1.gn@SD">
+ <title>Guinee TV1 (1080p) (fra1)  (French) (Entertainment)</title>
+ <desc>GuineeTV1.gn@SD</desc>
  </programme>
  <channel id="Gulli.fr@SD">
  <display-name>Gulli (1080p) (fra1)  (French) (Kids)</display-name>
@@ -51967,6 +51974,13 @@
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="i24NEWSFrench.il@SD">
  <title>i24NEWS French (1080p) (fra1)  (French) (News)</title>
  <desc>i24NEWSFrench.il@SD</desc>
+ </programme>
+ <channel id="IBMSoulTV.gn@SD">
+ <display-name>IBM Soul TV (1080p) (fra1)  (French) (Movies)</display-name>
+ </channel>
+ <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="IBMSoulTV.gn@SD">
+ <title>IBM Soul TV (1080p) (fra1)  (French) (Movies)</title>
+ <desc>IBMSoulTV.gn@SD</desc>
  </programme>
  <channel id="IciRadioCanadaTele.ca@CBAFTDT">
  <display-name>Ici Radio-Canada Tele CBAFT-DT [Geo-blocked] (fra1)  (French) (Undefined)</display-name>
@@ -52207,31 +52221,31 @@
  <desc>KozoomTV.fr@SD</desc>
  </programme>
  <channel id="KTO.fr@SD">
- <display-name>KTO (404p) [Not 24/7] (fra1)  (French) (Religious)</display-name>
+ <display-name>KTO (404p) [Not 24/7] (fra2)  (French) (Religious)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="KTO.fr@SD">
- <title>KTO (404p) [Not 24/7] (fra1)  (French) (Religious)</title>
+ <title>KTO (404p) [Not 24/7] (fra2)  (French) (Religious)</title>
  <desc>KTO.fr@SD</desc>
  </programme>
  <channel id="LEquipe.fr@SD">
- <display-name>L'Equipe (1080p) (fra1)  (French) (Sports)</display-name>
+ <display-name>L'Equipe (1080p) (fra2)  (French) (Sports)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="LEquipe.fr@SD">
- <title>L'Equipe (1080p) (fra1)  (French) (Sports)</title>
+ <title>L'Equipe (1080p) (fra2)  (French) (Sports)</title>
  <desc>LEquipe.fr@SD</desc>
  </programme>
  <channel id="LaUne.be@SD">
- <display-name>La Une (1080p) (fra1)  (French) (Entertainment)</display-name>
+ <display-name>La Une (1080p) (fra2)  (French) (Entertainment)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="LaUne.be@SD">
- <title>La Une (1080p) (fra1)  (French) (Entertainment)</title>
+ <title>La Une (1080p) (fra2)  (French) (Entertainment)</title>
  <desc>LaUne.be@SD</desc>
  </programme>
  <channel id="LauraDaveMediaTV.cm@SD">
- <display-name>Laura Dave Media TV (720p) (fra1)  (French) (General)</display-name>
+ <display-name>Laura Dave Media TV (720p) (fra2)  (French) (General)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="LauraDaveMediaTV.cm@SD">
- <title>Laura Dave Media TV (720p) (fra1)  (French) (General)</title>
+ <title>Laura Dave Media TV (720p) (fra2)  (French) (General)</title>
  <desc>LauraDaveMediaTV.cm@SD</desc>
  </programme>
  <channel id="LBFDRTV.cd@SD">
@@ -53754,38 +53768,38 @@
  <desc>TV2.dz@SD</desc>
  </programme>
  <channel id="TV3V.fr@SD">
- <display-name>TV3V (720p) (fra2)  (French) (General)</display-name>
+ <display-name>TV3V (720p) (fra3)  (French) (General)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="TV3V.fr@SD">
- <title>TV3V (720p) (fra2)  (French) (General)</title>
+ <title>TV3V (720p) (fra3)  (French) (General)</title>
  <desc>TV3V.fr@SD</desc>
  </programme>
  <channel id="TV5MondeAfrica.fr@SD">
- <display-name>TV5Monde Africa (720p) (fra2)  (French) (Undefined)</display-name>
+ <display-name>TV5Monde Africa (720p) (fra3)  (French) (Undefined)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="TV5MondeAfrica.fr@SD">
- <title>TV5Monde Africa (720p) (fra2)  (French) (Undefined)</title>
+ <title>TV5Monde Africa (720p) (fra3)  (French) (Undefined)</title>
  <desc>TV5MondeAfrica.fr@SD</desc>
  </programme>
  <channel id="TV5MondeAsia.fr@SD">
- <display-name>TV5Monde Asia (1080p) (fra2)  (French) (Undefined)</display-name>
+ <display-name>TV5Monde Asia (1080p) (fra3)  (French) (Undefined)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="TV5MondeAsia.fr@SD">
- <title>TV5Monde Asia (1080p) (fra2)  (French) (Undefined)</title>
+ <title>TV5Monde Asia (1080p) (fra3)  (French) (Undefined)</title>
  <desc>TV5MondeAsia.fr@SD</desc>
  </programme>
  <channel id="TV5MONDEChefs.fr@SD">
- <display-name>TV5MONDE Chefs (1080p) (fra2)  (French) (Cooking) (Lifestyle)</display-name>
+ <display-name>TV5MONDE Chefs (1080p) (fra3)  (French) (Cooking) (Lifestyle)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="TV5MONDEChefs.fr@SD">
- <title>TV5MONDE Chefs (1080p) (fra2)  (French) (Cooking) (Lifestyle)</title>
+ <title>TV5MONDE Chefs (1080p) (fra3)  (French) (Cooking) (Lifestyle)</title>
  <desc>TV5MONDEChefs.fr@SD</desc>
  </programme>
  <channel id="TV5MondeEurope.fr@SD">
- <display-name>TV5Monde Europe (1080p) (fra2)  (French) (General)</display-name>
+ <display-name>TV5Monde Europe (1080p) (fra3)  (French) (General)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="TV5MondeEurope.fr@SD">
- <title>TV5Monde Europe (1080p) (fra2)  (French) (General)</title>
+ <title>TV5Monde Europe (1080p) (fra3)  (French) (General)</title>
  <desc>TV5MondeEurope.fr@SD</desc>
  </programme>
  <channel id="TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD">
@@ -54328,10 +54342,10 @@
  <desc>Arsenal.ru@SD</desc>
  </programme>
  <channel id="ART.ru@SD">
- <display-name>ART (Russia) (576p) (rus1)  (Russian) (Culture)</display-name>
+ <display-name>ART (576p) (rus1)  (Russian) (Culture)</display-name>
  </channel>
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ART.ru@SD">
- <title>ART (Russia) (576p) (rus1)  (Russian) (Culture)</title>
+ <title>ART (576p) (rus1)  (Russian) (Culture)</title>
  <desc>ART.ru@SD</desc>
  </programme>
  <channel id="ARTNTV.us@SD">
@@ -58366,41 +58380,6 @@
  <title>Viasat Epic Drama Ukraine (576p) (rus3)  (Russian) (Series)</title>
  <desc>ViasatEpicDrama.uk@Ukraine</desc>
  </programme>
- <channel id="ViasatKino.ua@SD">
- <display-name>Viasat Kino (Ukraine) (576p) (rus3)  (Russian) (Movies)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ViasatKino.ua@SD">
- <title>Viasat Kino (Ukraine) (576p) (rus3)  (Russian) (Movies)</title>
- <desc>ViasatKino.ua@SD</desc>
- </programme>
- <channel id="ViasatKinoAction.ua@SD">
- <display-name>Viasat Kino Action (576p) (rus3)  (Russian) (Movies)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ViasatKinoAction.ua@SD">
- <title>Viasat Kino Action (576p) (rus3)  (Russian) (Movies)</title>
- <desc>ViasatKinoAction.ua@SD</desc>
- </programme>
- <channel id="ViasatKinoComedy.ua@SD">
- <display-name>Viasat Kino Comedy (rus3)  (Russian) (Comedy) (Movies)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ViasatKinoComedy.ua@SD">
- <title>Viasat Kino Comedy (rus3)  (Russian) (Comedy) (Movies)</title>
- <desc>ViasatKinoComedy.ua@SD</desc>
- </programme>
- <channel id="ViasatKinoWorld.ua@SD">
- <display-name>Viasat Kino World (rus3)  (Russian) (Movies)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ViasatKinoWorld.ua@SD">
- <title>Viasat Kino World (rus3)  (Russian) (Movies)</title>
- <desc>ViasatKinoWorld.ua@SD</desc>
- </programme>
- <channel id="ViasatSerial.ua@HD">
- <display-name>Viasat Serial (rus3)  (Russian) (Movies) (Series)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ViasatSerial.ua@HD">
- <title>Viasat Serial (rus3)  (Russian) (Movies) (Series)</title>
- <desc>ViasatSerial.ua@HD</desc>
- </programme>
  <channel id="vijuExplore.ru@SD">
  <display-name>viju Explore (576p) (rus3)  (Russian) (Documentary)</display-name>
  </channel>
@@ -58807,6 +58786,13 @@
  <title>Avers (480p) (ukr1)  (Ukrainian) (General)</title>
  <desc>Avers.ua@SD</desc>
  </programme>
+ <channel id="AvtoradioUkraine.ua@SD">
+ <display-name>Avtoradio Ukraine (ukr1)  (Ukrainian) (Auto)</display-name>
+ </channel>
+ <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="AvtoradioUkraine.ua@SD">
+ <title>Avtoradio Ukraine (ukr1)  (Ukrainian) (Auto)</title>
+ <desc>AvtoradioUkraine.ua@SD</desc>
+ </programme>
  <channel id="BaltaTV.ua@SD">
  <display-name>Balta TV (768p) (ukr1)  (Ukrainian) (General)</display-name>
  </channel>
@@ -58911,34 +58897,6 @@
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ChPinfo.ua@SD">
  <title>ChP info (576p) (ukr1)  (Ukrainian) (News)</title>
  <desc>ChPinfo.ua@SD</desc>
- </programme>
- <channel id="CinePlus.ua@SD">
- <display-name>Cine+ (ukr1)  (Ukrainian) (Movies)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="CinePlus.ua@SD">
- <title>Cine+ (ukr1)  (Ukrainian) (Movies)</title>
- <desc>CinePlus.ua@SD</desc>
- </programme>
- <channel id="CinePlusHit.ua@SD">
- <display-name>Cine+ Hit (ukr1)  (Ukrainian) (Movies)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="CinePlusHit.ua@SD">
- <title>Cine+ Hit (ukr1)  (Ukrainian) (Movies)</title>
- <desc>CinePlusHit.ua@SD</desc>
- </programme>
- <channel id="CinePlusKids.ua@SD">
- <display-name>Cine+ Kids (576p) (ukr1)  (Ukrainian) (Kids)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="CinePlusKids.ua@SD">
- <title>Cine+ Kids (576p) (ukr1)  (Ukrainian) (Kids)</title>
- <desc>CinePlusKids.ua@SD</desc>
- </programme>
- <channel id="CinePlusLegend.ua@SD">
- <display-name>Cine+ Legend (ukr1)  (Ukrainian) (Movies)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="CinePlusLegend.ua@SD">
- <title>Cine+ Legend (ukr1)  (Ukrainian) (Movies)</title>
- <desc>CinePlusLegend.ua@SD</desc>
  </programme>
  <channel id="ContinentE.ua@SD">
  <display-name>Continent E (1080p) (ukr1)  (Ukrainian) (Undefined)</display-name>
@@ -59563,13 +59521,6 @@
  <title>Rada TV (720p) (ukr1)  (Ukrainian) (Legislative)</title>
  <desc>RadaTV.ua@SD</desc>
  </programme>
- <channel id="RAZ3.ua@SD">
- <display-name>RAZ 3 (720p) (ukr1)  (Ukrainian) (Undefined)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="RAZ3.ua@SD">
- <title>RAZ 3 (720p) (ukr1)  (Ukrainian) (Undefined)</title>
- <desc>RAZ3.ua@SD</desc>
- </programme>
  <channel id="RAZ3International.ua@SD">
  <display-name>RAZ 3 International (ukr1)  (Ukrainian) (Undefined)</display-name>
  </channel>
@@ -59653,13 +59604,6 @@
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="Sonce.ua@SD">
  <title>Sonce (ukr1)  (Ukrainian) (Entertainment)</title>
  <desc>Sonce.ua@SD</desc>
- </programme>
- <channel id="SoncePlus.ua@SD">
- <display-name>Sonce+ (ukr1)  (Ukrainian) (Entertainment)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="SoncePlus.ua@SD">
- <title>Sonce+ (ukr1)  (Ukrainian) (Entertainment)</title>
- <desc>SoncePlus.ua@SD</desc>
  </programme>
  <channel id="Sport1.ua@SD">
  <display-name>Sport 1 (Ukraine) (576p) (ukr1)  (Ukrainian) (Sports)</display-name>
@@ -59857,6 +59801,13 @@
  <title>Tviy serial (1080p) (ukr1)  (Ukrainian) (Series)</title>
  <desc>Tviyserial.ua@SD</desc>
  </programme>
+ <channel id="UTravel.ua@SD">
+ <display-name>U Travel (ukr1)  (Ukrainian) (Travel)</display-name>
+ </channel>
+ <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="UTravel.ua@SD">
+ <title>U Travel (ukr1)  (Ukrainian) (Travel)</title>
+ <desc>UTravel.ua@SD</desc>
+ </programme>
  <channel id="UAMusic.ua@HD">
  <display-name>UA Music (1080p) (ukr1)  (Ukrainian) (Music)</display-name>
  </channel>
@@ -59884,20 +59835,6 @@
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ViasatExplore.ua@SD">
  <title>Viasat Explore (Ukraine) (576p) (ukr1)  (Ukrainian) (Undefined)</title>
  <desc>ViasatExplore.ua@SD</desc>
- </programme>
- <channel id="ViasatHistory.ua@SD">
- <display-name>Viasat History (Ukraine) (ukr1)  (Ukrainian) (Documentary)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ViasatHistory.ua@SD">
- <title>Viasat History (Ukraine) (ukr1)  (Ukrainian) (Documentary)</title>
- <desc>ViasatHistory.ua@SD</desc>
- </programme>
- <channel id="ViasatNature.ua@SD">
- <display-name>Viasat Nature (Ukraine) (ukr1)  (Ukrainian) (Undefined)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ViasatNature.ua@SD">
- <title>Viasat Nature (Ukraine) (ukr1)  (Ukrainian) (Undefined)</title>
- <desc>ViasatNature.ua@SD</desc>
  </programme>
  <channel id="Z.ua@SD">
  <display-name>Z (1080p) (ukr1)  (Ukrainian) (Undefined)</display-name>
@@ -61362,13 +61299,6 @@
  <title>ANT1 Cyprus (1080p) (ell1)  (Greek) (Entertainment)</title>
  <desc>ANT1Cyprus.cy@SD</desc>
  </programme>
- <channel id="ART.gr@SD">
- <display-name>ART (Greece) (480p) (ell1)  (Greek) (Culture)</display-name>
- </channel>
- <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="ART.gr@SD">
- <title>ART (Greece) (480p) (ell1)  (Greek) (Culture)</title>
- <desc>ART.gr@SD</desc>
- </programme>
  <channel id="AstraTV.gr@SD">
  <display-name>Astra TV (1080p) (ell1)  (Greek) (News)</display-name>
  </channel>
@@ -61452,6 +61382,13 @@
  <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="DELTATV.gr@SD">
  <title>DELTA TV (720p) (ell1)  (Greek) (General)</title>
  <desc>DELTATV.gr@SD</desc>
+ </programme>
+ <channel id="DisneyChannelEMEA.uk@SD">
+ <display-name>Disney Channel EMEA (576p) (ell1)  (Greek) (Kids)</display-name>
+ </channel>
+ <programme start="20261202000000 +0000" stop="20261204000000 +0000" channel="DisneyChannelEMEA.uk@SD">
+ <title>Disney Channel EMEA (576p) (ell1)  (Greek) (Kids)</title>
+ <desc>DisneyChannelEMEA.uk@SD</desc>
  </programme>
  <channel id="EbS.be@SD">
  <display-name>EbS (1080p) (ell1)  (Greek) (Legislative)</display-name>
