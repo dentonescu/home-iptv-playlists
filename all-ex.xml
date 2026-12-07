@@ -378,6 +378,13 @@
  <title>A2i TV (1080p) (eng1)  (English) (General)</title>
  <desc>A2iTV.it@SD</desc>
  </programme>
+ <channel id="ANews.tr@SD">
+ <display-name>A News (1080p) (eng1)  (English) (News)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANews.tr@SD">
+ <title>A News (1080p) (eng1)  (English) (News)</title>
+ <desc>ANews.tr@SD</desc>
+ </programme>
  <channel id="AE.us@East">
  <display-name>A&amp;E (1080p) (eng1)  (English) (Entertainment)</display-name>
  </channel>
@@ -1639,10 +1646,10 @@
  <desc>AreYouTheOne.se@SE</desc>
  </programme>
  <channel id="AreYouTheOne.se@DK">
- <display-name>Are You The One? DK (eng1)  (English) (Entertainment)</display-name>
+ <display-name>Are You The One? DK (eng2)  (English) (Entertainment)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="AreYouTheOne.se@DK">
- <title>Are You The One? DK (eng1)  (English) (Entertainment)</title>
+ <title>Are You The One? DK (eng2)  (English) (Entertainment)</title>
  <desc>AreYouTheOne.se@DK</desc>
  </programme>
  <channel id="AreYouTheOne.se@NO">
@@ -3291,10 +3298,10 @@
  <desc>BroadCity.se@SE</desc>
  </programme>
  <channel id="BroadCity.se@DK">
- <display-name>Broad City DK (eng2)  (English) (Comedy)</display-name>
+ <display-name>Broad City DK (eng3)  (English) (Comedy)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="BroadCity.se@DK">
- <title>Broad City DK (eng2)  (English) (Comedy)</title>
+ <title>Broad City DK (eng3)  (English) (Comedy)</title>
  <desc>BroadCity.se@DK</desc>
  </programme>
  <channel id="BroadCity.se@NO">
@@ -4957,10 +4964,10 @@
  <desc>CMTEqualPlay.us@SD</desc>
  </programme>
  <channel id="CMTV.us@SD">
- <display-name>CMTV (720p) (eng3)  (English) (General)</display-name>
+ <display-name>CMTV (720p) (eng4)  (English) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="CMTV.us@SD">
- <title>CMTV (720p) (eng3)  (English) (General)</title>
+ <title>CMTV (720p) (eng4)  (English) (General)</title>
  <desc>CMTV.us@SD</desc>
  </programme>
  <channel id="CMTvKenya.ke@SD">
@@ -6314,6 +6321,13 @@
  <title>Dog Whisperer (1080p) [Geo-blocked] (eng4)  (English) (Series)</title>
  <desc>DogWhisperer.us@UK</desc>
  </programme>
+ <channel id="DondeDieuTV.ng@SD">
+ <display-name>Don de Dieu TV (1080p) (eng4)  (English) (General)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="DondeDieuTV.ng@SD">
+ <title>Don de Dieu TV (1080p) (eng4)  (English) (General)</title>
+ <desc>DondeDieuTV.ng@SD</desc>
+ </programme>
  <channel id="DontTellTheBride.uk@SD">
  <display-name>Don't Tell The Bride (1080p) (eng4)  (English) (Series)</display-name>
  </channel>
@@ -6609,17 +6623,17 @@
  <desc>EmanChannel.uk@SD</desc>
  </programme>
  <channel id="EnergiaTV.bq@SD">
- <display-name>Energia TV (720p) [Not 24/7] (eng4)  (English) (General)</display-name>
+ <display-name>Energia TV (720p) [Not 24/7] (eng5)  (English) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="EnergiaTV.bq@SD">
- <title>Energia TV (720p) [Not 24/7] (eng4)  (English) (General)</title>
+ <title>Energia TV (720p) [Not 24/7] (eng5)  (English) (General)</title>
  <desc>EnergiaTV.bq@SD</desc>
  </programme>
  <channel id="EnglishClass.ru@SD">
- <display-name>English Class (1080p) (eng4)  (English) (Education)</display-name>
+ <display-name>English Class (1080p) (eng5)  (English) (Education)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="EnglishClass.ru@SD">
- <title>English Class (1080p) (eng4)  (English) (Education)</title>
+ <title>English Class (1080p) (eng5)  (English) (Education)</title>
  <desc>EnglishClass.ru@SD</desc>
  </programme>
  <channel id="EnglishClubTV.uk@SD">
@@ -6763,11 +6777,18 @@
  <desc>Eurosport2.fr@UK</desc>
  </programme>
  <channel id="Eurosport.fr@Asia">
- <display-name>Eurosport (eng5)  (English) (Sports)</display-name>
+ <display-name>Eurosport (France) (eng5)  (English) (Sports)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Eurosport.fr@Asia">
- <title>Eurosport (eng5)  (English) (Sports)</title>
+ <title>Eurosport (France) (eng5)  (English) (Sports)</title>
  <desc>Eurosport.fr@Asia</desc>
+ </programme>
+ <channel id="Eurosport.no@SD">
+ <display-name>Eurosport (Norway) (eng5)  (English) (Sports)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Eurosport.no@SD">
+ <title>Eurosport (Norway) (eng5)  (English) (Sports)</title>
+ <desc>Eurosport.no@SD</desc>
  </programme>
  <channel id="EurovisionSport.uk@Europe">
  <display-name>Eurovision Sport (1080p) (eng5)  (English) (Sports)</display-name>
@@ -8233,24 +8254,24 @@
  <desc>GreaterLoveTV.us@SD</desc>
  </programme>
  <channel id="GreensboroTV.us@SD">
- <display-name>Greensboro TV (720p) (eng5)  (English) (Legislative)</display-name>
+ <display-name>Greensboro TV (720p) (eng6)  (English) (Legislative)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="GreensboroTV.us@SD">
- <title>Greensboro TV (720p) (eng5)  (English) (Legislative)</title>
+ <title>Greensboro TV (720p) (eng6)  (English) (Legislative)</title>
  <desc>GreensboroTV.us@SD</desc>
  </programme>
  <channel id="GritXtra.us@SD">
- <display-name>Grit Xtra (1080p) (eng5)  (English) (Entertainment)</display-name>
+ <display-name>Grit Xtra (1080p) (eng6)  (English) (Entertainment)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="GritXtra.us@SD">
- <title>Grit Xtra (1080p) (eng5)  (English) (Entertainment)</title>
+ <title>Grit Xtra (1080p) (eng6)  (English) (Entertainment)</title>
  <desc>GritXtra.us@SD</desc>
  </programme>
  <channel id="GrjngoWesternMovies.de@SD">
- <display-name>Grjngo Western Movies (720p) (eng5)  (English) (Movies)</display-name>
+ <display-name>Grjngo Western Movies (720p) (eng6)  (English) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="GrjngoWesternMovies.de@SD">
- <title>Grjngo Western Movies (720p) (eng5)  (English) (Movies)</title>
+ <title>Grjngo Western Movies (720p) (eng6)  (English) (Movies)</title>
  <desc>GrjngoWesternMovies.de@SD</desc>
  </programme>
  <channel id="GSShop.kr@SD">
@@ -9885,24 +9906,24 @@
  <desc>KSCE381.us@HD</desc>
  </programme>
  <channel id="KSCE383.us@HD">
- <display-name>KSCE 38.3 (360p) (eng6)  (English) (Religious)</display-name>
+ <display-name>KSCE 38.3 (360p) (eng7)  (English) (Religious)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="KSCE383.us@HD">
- <title>KSCE 38.3 (360p) (eng6)  (English) (Religious)</title>
+ <title>KSCE 38.3 (360p) (eng7)  (English) (Religious)</title>
  <desc>KSCE383.us@HD</desc>
  </programme>
  <channel id="KSTVUganda.ug@SD">
- <display-name>KSTV Uganda (eng6)  (English) (Religious)</display-name>
+ <display-name>KSTV Uganda (eng7)  (English) (Religious)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="KSTVUganda.ug@SD">
- <title>KSTV Uganda (eng6)  (English) (Religious)</title>
+ <title>KSTV Uganda (eng7)  (English) (Religious)</title>
  <desc>KSTVUganda.ug@SD</desc>
  </programme>
  <channel id="KTOO360TV.us@KTOOTV">
- <display-name>KTOO 360TV KTOO-TV (1080p) (eng6)  (English) (Undefined)</display-name>
+ <display-name>KTOO 360TV KTOO-TV (1080p) (eng7)  (English) (Undefined)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="KTOO360TV.us@KTOOTV">
- <title>KTOO 360TV KTOO-TV (1080p) (eng6)  (English) (Undefined)</title>
+ <title>KTOO 360TV KTOO-TV (1080p) (eng7)  (English) (Undefined)</title>
  <desc>KTOO360TV.us@KTOOTV</desc>
  </programme>
  <channel id="KTV2.kw@SD">
@@ -11530,24 +11551,24 @@
  <desc>MTVExOnTheBeach.se@DK</desc>
  </programme>
  <channel id="MTVExOnTheBeach.se@NO">
- <display-name>MTV Ex On The Beach NO (eng7)  (English) (Entertainment)</display-name>
+ <display-name>MTV Ex On The Beach NO (eng8)  (English) (Entertainment)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="MTVExOnTheBeach.se@NO">
- <title>MTV Ex On The Beach NO (eng7)  (English) (Entertainment)</title>
+ <title>MTV Ex On The Beach NO (eng8)  (English) (Entertainment)</title>
  <desc>MTVExOnTheBeach.se@NO</desc>
  </programme>
  <channel id="MTVFlowLatino.us@SD">
- <display-name>MTV Flow Latino (720p) (eng7)  (English) (Music)</display-name>
+ <display-name>MTV Flow Latino (720p) (eng8)  (English) (Music)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="MTVFlowLatino.us@SD">
- <title>MTV Flow Latino (720p) (eng7)  (English) (Music)</title>
+ <title>MTV Flow Latino (720p) (eng8)  (English) (Music)</title>
  <desc>MTVFlowLatino.us@SD</desc>
  </programme>
  <channel id="MTVGlobal.uk@SD">
- <display-name>MTV Global (eng7)  (English) (Entertainment)</display-name>
+ <display-name>MTV Global (eng8)  (English) (Entertainment)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="MTVGlobal.uk@SD">
- <title>MTV Global (eng7)  (English) (Entertainment)</title>
+ <title>MTV Global (eng8)  (English) (Entertainment)</title>
  <desc>MTVGlobal.uk@SD</desc>
  </programme>
  <channel id="MTVGuyana.gy@SD">
@@ -12621,6 +12642,13 @@
  <title>Nickelodeon Arabia (1080i) (eng8)  (English) (Kids)</title>
  <desc>NickelodeonArabia.ae@SD</desc>
  </programme>
+ <channel id="NickelodeonAsia.sg@HD">
+ <display-name>Nickelodeon Asia HD (1080i) (eng8)  (English) (Kids)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="NickelodeonAsia.sg@HD">
+ <title>Nickelodeon Asia HD (1080i) (eng8)  (English) (Kids)</title>
+ <desc>NickelodeonAsia.sg@HD</desc>
+ </programme>
  <channel id="NickelodeonAsia.sg@Indonesia">
  <display-name>Nickelodeon Asia Indonesia (720p) (eng8)  (English) (Kids)</display-name>
  </channel>
@@ -12634,6 +12662,13 @@
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Nickelodeonenespanol.us@SD">
  <title>Nickelodeon en espanol (eng8)  (English) (Kids)</title>
  <desc>Nickelodeonenespanol.us@SD</desc>
+ </programme>
+ <channel id="NickelodeonGlobal.uk@SD">
+ <display-name>Nickelodeon Global (576p) (eng8)  (English) (Kids)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="NickelodeonGlobal.uk@SD">
+ <title>Nickelodeon Global (576p) (eng8)  (English) (Kids)</title>
+ <desc>NickelodeonGlobal.uk@SD</desc>
  </programme>
  <channel id="NickelodeonPlutoTV.us@SD">
  <display-name>Nickelodeon Pluto TV (720p) (eng8)  (English) (Animation) (Kids)</display-name>
@@ -13126,31 +13161,31 @@
  <desc>OntarioPublicAccessChannel.us@SD</desc>
  </programme>
  <channel id="OnTV4U.us@SD">
- <display-name>OnTV4U (1080p) (eng8)  (English) (Shop)</display-name>
+ <display-name>OnTV4U (1080p) (eng9)  (English) (Shop)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="OnTV4U.us@SD">
- <title>OnTV4U (1080p) (eng8)  (English) (Shop)</title>
+ <title>OnTV4U (1080p) (eng9)  (English) (Shop)</title>
  <desc>OnTV4U.us@SD</desc>
  </programme>
  <channel id="OrangeGovernmentAccessTV.us@SD">
- <display-name>Orange Government Access TV (720p) (eng8)  (English) (Legislative)</display-name>
+ <display-name>Orange Government Access TV (720p) (eng9)  (English) (Legislative)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="OrangeGovernmentAccessTV.us@SD">
- <title>Orange Government Access TV (720p) (eng8)  (English) (Legislative)</title>
+ <title>Orange Government Access TV (720p) (eng9)  (English) (Legislative)</title>
  <desc>OrangeGovernmentAccessTV.us@SD</desc>
  </programme>
  <channel id="OSBCTV.ng@SD">
- <display-name>OSBC TV (480p) (eng8)  (English) (General)</display-name>
+ <display-name>OSBC TV (480p) (eng9)  (English) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="OSBCTV.ng@SD">
- <title>OSBC TV (480p) (eng8)  (English) (General)</title>
+ <title>OSBC TV (480p) (eng9)  (English) (General)</title>
  <desc>OSBCTV.ng@SD</desc>
  </programme>
  <channel id="OSNMoviesAction.ae@SD">
- <display-name>OSN Movies Action (1080p) (eng8)  (English) (Movies)</display-name>
+ <display-name>OSN Movies Action (1080p) (eng9)  (English) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="OSNMoviesAction.ae@SD">
- <title>OSN Movies Action (1080p) (eng8)  (English) (Movies)</title>
+ <title>OSN Movies Action (1080p) (eng9)  (English) (Movies)</title>
  <desc>OSNMoviesAction.ae@SD</desc>
  </programme>
  <channel id="OTV.gh@SD">
@@ -14728,6 +14763,13 @@
  <title>PowerNation TV (1080p) (eng9)  (English) (Auto)</title>
  <desc>PowerNationTV.us@SD</desc>
  </programme>
+ <channel id="PPPTV.ke@SD">
+ <display-name>PPP TV (1080p) (eng9)  (English) (Undefined)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="PPPTV.ke@SD">
+ <title>PPP TV (1080p) (eng9)  (English) (Undefined)</title>
+ <desc>PPPTV.ke@SD</desc>
+ </programme>
  <channel id="PraiseTV.pk@SD">
  <display-name>Praise TV (720p) (eng9)  (English) (Undefined)</display-name>
  </channel>
@@ -14792,45 +14834,45 @@
  <desc>PSDTV.us@SD</desc>
  </programme>
  <channel id="PSLTV.us@SD">
- <display-name>PSL TV (360p) (eng9)  (English) (Legislative)</display-name>
+ <display-name>PSL TV (360p) (eng10)  (English) (Legislative)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="PSLTV.us@SD">
- <title>PSL TV (360p) (eng9)  (English) (Legislative)</title>
+ <title>PSL TV (360p) (eng10)  (English) (Legislative)</title>
  <desc>PSLTV.us@SD</desc>
  </programme>
  <channel id="PSMNews.mv@SD">
- <display-name>PSM News (eng9)  (English) (News)</display-name>
+ <display-name>PSM News (eng10)  (English) (News)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="PSMNews.mv@SD">
- <title>PSM News (eng9)  (English) (News)</title>
+ <title>PSM News (eng10)  (English) (News)</title>
  <desc>PSMNews.mv@SD</desc>
  </programme>
  <channel id="PTLTVNetwork.us@SD">
- <display-name>PTL TV Network (1080p) (eng9)  (English) (Religious)</display-name>
+ <display-name>PTL TV Network (1080p) (eng10)  (English) (Religious)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="PTLTVNetwork.us@SD">
- <title>PTL TV Network (1080p) (eng9)  (English) (Religious)</title>
+ <title>PTL TV Network (1080p) (eng10)  (English) (Religious)</title>
  <desc>PTLTVNetwork.us@SD</desc>
  </programme>
  <channel id="Public4KTV.np@HD">
- <display-name>Public 4K TV HD (eng9)  (English) (Entertainment)</display-name>
+ <display-name>Public 4K TV HD (eng10)  (English) (Entertainment)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Public4KTV.np@HD">
- <title>Public 4K TV HD (eng9)  (English) (Entertainment)</title>
+ <title>Public 4K TV HD (eng10)  (English) (Entertainment)</title>
  <desc>Public4KTV.np@HD</desc>
  </programme>
  <channel id="PublicNews.pk@SD">
- <display-name>Public News (1080p) (eng9)  (English) (News)</display-name>
+ <display-name>Public News (1080p) (eng10)  (English) (News)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="PublicNews.pk@SD">
- <title>Public News (1080p) (eng9)  (English) (News)</title>
+ <title>Public News (1080p) (eng10)  (English) (News)</title>
  <desc>PublicNews.pk@SD</desc>
  </programme>
  <channel id="Pulse95Radio.ae@SD">
- <display-name>Pulse95 Radio (1080p) (eng9)  (English) (Undefined)</display-name>
+ <display-name>Pulse95 Radio (1080p) (eng10)  (English) (Undefined)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Pulse95Radio.ae@SD">
- <title>Pulse95 Radio (1080p) (eng9)  (English) (Undefined)</title>
+ <title>Pulse95 Radio (1080p) (eng10)  (English) (Undefined)</title>
  <desc>Pulse95Radio.ae@SD</desc>
  </programme>
  <channel id="PureFlixTV.us@SD">
@@ -15673,13 +15715,6 @@
  <title>S4C (1080p) [Geo-blocked] (eng10)  (English) (Undefined)</title>
  <desc>S4C.uk@SD</desc>
  </programme>
- <channel id="SSport2.tr@SD">
- <display-name>S Sport 2 (eng10)  (English) (Sports)</display-name>
- </channel>
- <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="SSport2.tr@SD">
- <title>S Sport 2 (eng10)  (English) (Sports)</title>
- <desc>SSport2.tr@SD</desc>
- </programme>
  <channel id="SABC1.za@SD">
  <display-name>SABC 1 (720p) [Geo-blocked] (eng10)  (English) (Undefined)</display-name>
  </channel>
@@ -16423,38 +16458,38 @@
  <desc>SoReal.us@UK</desc>
  </programme>
  <channel id="SonicTV.us@SD">
- <display-name>Sonic TV (720p) (eng10)  (English) (Animation)</display-name>
+ <display-name>Sonic TV (720p) (eng11)  (English) (Animation)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="SonicTV.us@SD">
- <title>Sonic TV (720p) (eng10)  (English) (Animation)</title>
+ <title>Sonic TV (720p) (eng11)  (English) (Animation)</title>
  <desc>SonicTV.us@SD</desc>
  </programme>
  <channel id="SonyMovies.us@SD">
- <display-name>Sony Movies (United States) (720p) (eng10)  (English) (Movies)</display-name>
+ <display-name>Sony Movies (United States) (720p) (eng11)  (English) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="SonyMovies.us@SD">
- <title>Sony Movies (United States) (720p) (eng10)  (English) (Movies)</title>
+ <title>Sony Movies (United States) (720p) (eng11)  (English) (Movies)</title>
  <desc>SonyMovies.us@SD</desc>
  </programme>
  <channel id="SorozatPlus.hu@SD">
- <display-name>Sorozat+ (eng10)  (English) (Undefined)</display-name>
+ <display-name>Sorozat+ (eng11)  (English) (Undefined)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="SorozatPlus.hu@SD">
- <title>Sorozat+ (eng10)  (English) (Undefined)</title>
+ <title>Sorozat+ (eng11)  (English) (Undefined)</title>
  <desc>SorozatPlus.hu@SD</desc>
  </programme>
  <channel id="SoundViewCommunityMedia.us@SD">
- <display-name>Sound View Community Media (480p) (eng10)  (English) (General)</display-name>
+ <display-name>Sound View Community Media (480p) (eng11)  (English) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="SoundViewCommunityMedia.us@SD">
- <title>Sound View Community Media (480p) (eng10)  (English) (General)</title>
+ <title>Sound View Community Media (480p) (eng11)  (English) (General)</title>
  <desc>SoundViewCommunityMedia.us@SD</desc>
  </programme>
  <channel id="SoundcityTV.ng@SD">
- <display-name>Soundcity TV (eng10)  (English) (Undefined)</display-name>
+ <display-name>Soundcity TV (eng11)  (English) (Undefined)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="SoundcityTV.ng@SD">
- <title>Soundcity TV (eng10)  (English) (Undefined)</title>
+ <title>Soundcity TV (eng11)  (English) (Undefined)</title>
  <desc>SoundcityTV.ng@SD</desc>
  </programme>
  <channel id="SouthPark.us@CA">
@@ -17297,13 +17332,6 @@
  <title>T+E (720p) (eng11)  (English) (Series)</title>
  <desc>TPlusE.ca@SD</desc>
  </programme>
- <channel id="TaiwanPlusTV.tw@SD">
- <display-name>Taiwan Plus TV (1080p) (eng11)  (English) (Undefined)</display-name>
- </channel>
- <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TaiwanPlusTV.tw@SD">
- <title>Taiwan Plus TV (1080p) (eng11)  (English) (Undefined)</title>
- <desc>TaiwanPlusTV.tw@SD</desc>
- </programme>
  <channel id="TalentTV.lk@HD">
  <display-name>Talent TV (720p) (eng11)  (English) (Sports)</display-name>
  </channel>
@@ -18089,31 +18117,31 @@
  <desc>ThePetCollective.us@India</desc>
  </programme>
  <channel id="ThePetCollective.us@Mexico">
- <display-name>The Pet Collective Mexico (720p) (eng11)  (English) (Family)</display-name>
+ <display-name>The Pet Collective Mexico (720p) (eng12)  (English) (Family)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ThePetCollective.us@Mexico">
- <title>The Pet Collective Mexico (720p) (eng11)  (English) (Family)</title>
+ <title>The Pet Collective Mexico (720p) (eng12)  (English) (Family)</title>
  <desc>ThePetCollective.us@Mexico</desc>
  </programme>
  <channel id="ThePetCollective.us@Poland">
- <display-name>The Pet Collective Poland (720p) (eng11)  (English) (Family)</display-name>
+ <display-name>The Pet Collective Poland (720p) (eng12)  (English) (Family)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ThePetCollective.us@Poland">
- <title>The Pet Collective Poland (720p) (eng11)  (English) (Family)</title>
+ <title>The Pet Collective Poland (720p) (eng12)  (English) (Family)</title>
  <desc>ThePetCollective.us@Poland</desc>
  </programme>
  <channel id="ThePetCollective.us@Sweden">
- <display-name>The Pet Collective Sweden (720p) (eng11)  (English) (Family)</display-name>
+ <display-name>The Pet Collective Sweden (720p) (eng12)  (English) (Family)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ThePetCollective.us@Sweden">
- <title>The Pet Collective Sweden (720p) (eng11)  (English) (Family)</title>
+ <title>The Pet Collective Sweden (720p) (eng12)  (English) (Family)</title>
  <desc>ThePetCollective.us@Sweden</desc>
  </programme>
  <channel id="ThePetCollective.us@UK">
- <display-name>The Pet Collective UK (720p) (eng11)  (English) (Family)</display-name>
+ <display-name>The Pet Collective UK (720p) (eng12)  (English) (Family)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ThePetCollective.us@UK">
- <title>The Pet Collective UK (720p) (eng11)  (English) (Family)</title>
+ <title>The Pet Collective UK (720p) (eng12)  (English) (Family)</title>
  <desc>ThePetCollective.us@UK</desc>
  </programme>
  <channel id="ThePointTelevsionNetwork.us@SD">
@@ -19678,31 +19706,31 @@
  <desc>Vevo2K.us@SD</desc>
  </programme>
  <channel id="Vevo70s.us@SD">
- <display-name>Vevo '70s (1080p) (eng12)  (English) (Music)</display-name>
+ <display-name>Vevo '70s (1080p) (eng13)  (English) (Music)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Vevo70s.us@SD">
- <title>Vevo '70s (1080p) (eng12)  (English) (Music)</title>
+ <title>Vevo '70s (1080p) (eng13)  (English) (Music)</title>
  <desc>Vevo70s.us@SD</desc>
  </programme>
  <channel id="Vevo80s.us@SD">
- <display-name>Vevo '80s (1080p) (eng12)  (English) (Music)</display-name>
+ <display-name>Vevo '80s (1080p) (eng13)  (English) (Music)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Vevo80s.us@SD">
- <title>Vevo '80s (1080p) (eng12)  (English) (Music)</title>
+ <title>Vevo '80s (1080p) (eng13)  (English) (Music)</title>
  <desc>Vevo80s.us@SD</desc>
  </programme>
  <channel id="Vevo90s.us@SD">
- <display-name>Vevo '90s (1080p) (eng12)  (English) (Music)</display-name>
+ <display-name>Vevo '90s (1080p) (eng13)  (English) (Music)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Vevo90s.us@SD">
- <title>Vevo '90s (1080p) (eng12)  (English) (Music)</title>
+ <title>Vevo '90s (1080p) (eng13)  (English) (Music)</title>
  <desc>Vevo90s.us@SD</desc>
  </programme>
  <channel id="VevoCountry.us@SD">
- <display-name>Vevo Country (eng12)  (English) (Music)</display-name>
+ <display-name>Vevo Country (eng13)  (English) (Music)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="VevoCountry.us@SD">
- <title>Vevo Country (eng12)  (English) (Music)</title>
+ <title>Vevo Country (eng13)  (English) (Music)</title>
  <desc>VevoCountry.us@SD</desc>
  </programme>
  <channel id="VevoHipHop.us@SD">
@@ -23114,6 +23142,13 @@
  <title>Den Haag TV (1080p) [Not 24/7] (nld1)  (Dutch) (General)</title>
  <desc>DenHaagTV.nl@SD</desc>
  </programme>
+ <channel id="DisneyChannel.be@SD">
+ <display-name>Disney Channel (Belgium) (nld1)  (Dutch) (Kids)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="DisneyChannel.be@SD">
+ <title>Disney Channel (Belgium) (nld1)  (Dutch) (Kids)</title>
+ <desc>DisneyChannel.be@SD</desc>
+ </programme>
  <channel id="DitisHelmond.nl@SD">
  <display-name>Dit is Helmond (480p) (nld1)  (Dutch) (General)</display-name>
  </channel>
@@ -24493,6 +24528,13 @@
  <title>House of Lies (swe1)  (Swedish) (Series)</title>
  <desc>HouseofLies.se@SE</desc>
  </programme>
+ <channel id="InvestigationDiscovery.se@SD">
+ <display-name>Investigation Discovery (Sweden) (swe1)  (Swedish) (Documentary)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="InvestigationDiscovery.se@SD">
+ <title>Investigation Discovery (Sweden) (swe1)  (Swedish) (Documentary)</title>
+ <desc>InvestigationDiscovery.se@SD</desc>
+ </programme>
  <channel id="JerseyShoreFamilyVacation.se@SE">
  <display-name>Jersey Shore Family Vacation (swe1)  (Swedish) (Entertainment)</display-name>
  </channel>
@@ -24919,6 +24961,20 @@
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="UngaMammor.se@SE">
  <title>Unga Mammor (swe1)  (Swedish) (Series)</title>
  <desc>UngaMammor.se@SE</desc>
+ </programme>
+ <channel id="VSeries.se@SD">
+ <display-name>V Series (swe1)  (Swedish) (Series)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="VSeries.se@SD">
+ <title>V Series (swe1)  (Swedish) (Series)</title>
+ <desc>VSeries.se@SD</desc>
+ </programme>
+ <channel id="VSportGolf.se@SD">
+ <display-name>V Sport Golf (swe1)  (Swedish) (Sports)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="VSportGolf.se@SD">
+ <title>V Sport Golf (swe1)  (Swedish) (Sports)</title>
+ <desc>VSportGolf.se@SD</desc>
  </programme>
  <channel id="ViafreeMovies.se@SE">
  <display-name>Viafree Movies (swe1)  (Swedish) (Movies)</display-name>
@@ -25501,6 +25557,13 @@
  <title>Wildfire NO (nor1)  (Norwegian) (Series)</title>
  <desc>Wildfire.se@NO</desc>
  </programme>
+ <channel id="6eren.dk@SD">
+ <display-name>6'eren (dan1)  (Danish) (Documentary)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="6eren.dk@SD">
+ <title>6'eren (dan1)  (Danish) (Documentary)</title>
+ <desc>6eren.dk@SD</desc>
+ </programme>
  <channel id="7thHeaven.se@DK">
  <display-name>7th Heaven DK (dan1)  (Danish) (Series)</display-name>
  </channel>
@@ -25606,6 +25669,13 @@
  <title>Bull DK (dan1)  (Danish) (Series)</title>
  <desc>Bull.se@DK</desc>
  </programme>
+ <channel id="Canal9.dk@SD">
+ <display-name>Canal 9 (Denmark) (dan1)  (Danish) (Undefined)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Canal9.dk@SD">
+ <title>Canal 9 (Denmark) (dan1)  (Danish) (Undefined)</title>
+ <desc>Canal9.dk@SD</desc>
+ </programme>
  <channel id="CarolineintheCity.se@DK">
  <display-name>Caroline in the City DK (dan1)  (Danish) (Comedy)</display-name>
  </channel>
@@ -25655,11 +25725,18 @@
  <title>Den gule sofa med Allan Sindberg (dan1)  (Danish) (Entertainment)</title>
  <desc>DengulesofamedAllanSindberg.se@DK</desc>
  </programme>
+ <channel id="DiscoveryChannel.dk@SD">
+ <display-name>Discovery Channel (Denmark) (dan1)  (Danish) (Entertainment)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="DiscoveryChannel.dk@SD">
+ <title>Discovery Channel (Denmark) (dan1)  (Danish) (Entertainment)</title>
+ <desc>DiscoveryChannel.dk@SD</desc>
+ </programme>
  <channel id="DR1.dk@SD">
- <display-name>DR1 (1080p) [Geo-blocked] (dan1)  (Danish) (General)</display-name>
+ <display-name>DR1 (dan1)  (Danish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="DR1.dk@SD">
- <title>DR1 (1080p) [Geo-blocked] (dan1)  (Danish) (General)</title>
+ <title>DR1 (dan1)  (Danish) (General)</title>
  <desc>DR1.dk@SD</desc>
  </programme>
  <channel id="DR2.dk@SD">
@@ -25670,10 +25747,10 @@
  <desc>DR2.dk@SD</desc>
  </programme>
  <channel id="DRRamasjang.dk@SD">
- <display-name>DR Ramasjang (720p) [Geo-blocked] (dan1)  (Danish) (Kids)</display-name>
+ <display-name>DR Ramasjang (dan1)  (Danish) (Kids)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="DRRamasjang.dk@SD">
- <title>DR Ramasjang (720p) [Geo-blocked] (dan1)  (Danish) (Kids)</title>
+ <title>DR Ramasjang (dan1)  (Danish) (Kids)</title>
  <desc>DRRamasjang.dk@SD</desc>
  </programme>
  <channel id="DRTV.dk@SD">
@@ -25760,6 +25837,13 @@
  <title>House of Lies DK (dan1)  (Danish) (Series)</title>
  <desc>HouseofLies.se@DK</desc>
  </programme>
+ <channel id="InvestigationDiscovery.se@SD">
+ <display-name>Investigation Discovery (Sweden) (dan1)  (Danish) (Documentary)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="InvestigationDiscovery.se@SD">
+ <title>Investigation Discovery (Sweden) (dan1)  (Danish) (Documentary)</title>
+ <desc>InvestigationDiscovery.se@SD</desc>
+ </programme>
  <channel id="JerseyShoreFamilyVacation.se@DK">
  <display-name>Jersey Shore Family Vacation DK (dan1)  (Danish) (Entertainment)</display-name>
  </channel>
@@ -25773,6 +25857,20 @@
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="JudgeJudy.se@DK">
  <title>Judge Judy (Sweden) DK (dan1)  (Danish) (Series)</title>
  <desc>JudgeJudy.se@DK</desc>
+ </programme>
+ <channel id="Kanal4.dk@SD">
+ <display-name>Kanal 4 (dan1)  (Danish) (Entertainment)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Kanal4.dk@SD">
+ <title>Kanal 4 (dan1)  (Danish) (Entertainment)</title>
+ <desc>Kanal4.dk@SD</desc>
+ </programme>
+ <channel id="Kanal5.dk@SD">
+ <display-name>Kanal 5 (Denmark) (dan1)  (Danish) (Entertainment)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Kanal5.dk@SD">
+ <title>Kanal 5 (Denmark) (dan1)  (Danish) (Entertainment)</title>
+ <desc>Kanal5.dk@SD</desc>
  </programme>
  <channel id="KanalHovedstaden.dk@SD">
  <display-name>Kanal Hovedstaden (720p) [Not 24/7] (dan1)  (Danish) (General)</display-name>
@@ -25871,6 +25969,13 @@
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="MTVTheHills.se@DK">
  <title>MTV The Hills DK (dan1)  (Danish) (Entertainment)</title>
  <desc>MTVTheHills.se@DK</desc>
+ </programme>
+ <channel id="NationalGeographic.dk@SD">
+ <display-name>National Geographic (Denmark) (dan1)  (Danish) (Documentary)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="NationalGeographic.dk@SD">
+ <title>National Geographic (Denmark) (dan1)  (Danish) (Documentary)</title>
+ <desc>NationalGeographic.dk@SD</desc>
  </programme>
  <channel id="NCISDetbedstemedGibbs.se@DK">
  <display-name>NCIS: Det bedste med Gibbs (dan1)  (Danish) (Series)</display-name>
@@ -26222,6 +26327,13 @@
  <title>Til Middag Hos (dan1)  (Danish) (Cooking) (Lifestyle)</title>
  <desc>TilMiddagHos.se@DK</desc>
  </programme>
+ <channel id="TV2.dk@SD">
+ <display-name>TV 2 (dan1)  (Danish) (Undefined)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TV2.dk@SD">
+ <title>TV 2 (dan1)  (Danish) (Undefined)</title>
+ <desc>TV2.dk@SD</desc>
+ </programme>
  <channel id="TV2Bornholm.dk@SD">
  <display-name>TV 2/Bornholm (1080p) [Not 24/7] (dan1)  (Danish) (Undefined)</display-name>
  </channel>
@@ -26235,6 +26347,34 @@
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TV2Fyn.dk@SD">
  <title>TV 2 Fyn (1080p) (dan1)  (Danish) (Undefined)</title>
  <desc>TV2Fyn.dk@SD</desc>
+ </programme>
+ <channel id="TV2News.dk@SD">
+ <display-name>TV 2 News (dan1)  (Danish) (News)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TV2News.dk@SD">
+ <title>TV 2 News (dan1)  (Danish) (News)</title>
+ <desc>TV2News.dk@SD</desc>
+ </programme>
+ <channel id="TV2Sport.dk@SD">
+ <display-name>TV 2 Sport (dan1)  (Danish) (Sports)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TV2Sport.dk@SD">
+ <title>TV 2 Sport (dan1)  (Danish) (Sports)</title>
+ <desc>TV2Sport.dk@SD</desc>
+ </programme>
+ <channel id="TV3.dk@SD">
+ <display-name>TV3 (Denmark) (dan1)  (Danish) (Undefined)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TV3.dk@SD">
+ <title>TV3 (Denmark) (dan1)  (Danish) (Undefined)</title>
+ <desc>TV3.dk@SD</desc>
+ </programme>
+ <channel id="TV3Plus.dk@SD">
+ <display-name>TV3+ (dan1)  (Danish) (Undefined)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TV3Plus.dk@SD">
+ <title>TV3+ (dan1)  (Danish) (Undefined)</title>
+ <desc>TV3Plus.dk@SD</desc>
  </programme>
  <channel id="TVfromtheDanishParliament.dk@SD">
  <display-name>TV from the Danish Parliament (1080p) [Not 24/7] (dan1)  (Danish) (Legislative)</display-name>
@@ -28546,6 +28686,13 @@
  <title>AE Radio TV (720p) [Not 24/7] (spa1)  (Spanish) (Music)</title>
  <desc>AERadioTV.cl@SD</desc>
  </programme>
+ <channel id="AfortunadasTV.es@SD">
+ <display-name>Afortunadas TV (720p) (spa1)  (Spanish) (Undefined)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="AfortunadasTV.es@SD">
+ <title>Afortunadas TV (720p) (spa1)  (Spanish) (Undefined)</title>
+ <desc>AfortunadasTV.es@SD</desc>
+ </programme>
  <channel id="AgapeTV.sv@SD">
  <display-name>Agape TV (720p) (spa1)  (Spanish) (Religious)</display-name>
  </channel>
@@ -28596,11 +28743,18 @@
  <desc>AguilaTV.do@HD</desc>
  </programme>
  <channel id="AhoraTV.do@SD">
- <display-name>Ahora TV (1080p) [Not 24/7] (spa1)  (Spanish) (General)</display-name>
+ <display-name>Ahora TV (Dominican Republic) (1080p) [Not 24/7] (spa1)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="AhoraTV.do@SD">
- <title>Ahora TV (1080p) [Not 24/7] (spa1)  (Spanish) (General)</title>
+ <title>Ahora TV (Dominican Republic) (1080p) [Not 24/7] (spa1)  (Spanish) (General)</title>
  <desc>AhoraTV.do@SD</desc>
+ </programme>
+ <channel id="AhoraTV.es@SD">
+ <display-name>Ahora TV (Spain) (spa1)  (Spanish) (General)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="AhoraTV.es@SD">
+ <title>Ahora TV (Spain) (spa1)  (Spanish) (General)</title>
+ <desc>AhoraTV.es@SD</desc>
  </programme>
  <channel id="AIONTV.do@SD">
  <display-name>AION TV (1080p) [Not 24/7] (spa1)  (Spanish) (General)</display-name>
@@ -29716,17 +29870,17 @@
  <desc>Boing.es@SD</desc>
  </programme>
  <channel id="BoliviaPuntoTV.bo@SD">
- <display-name>Bolivia Punto TV (1080p) (spa1)  (Spanish) (Entertainment)</display-name>
+ <display-name>Bolivia Punto TV (1080p) (spa2)  (Spanish) (Entertainment)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="BoliviaPuntoTV.bo@SD">
- <title>Bolivia Punto TV (1080p) (spa1)  (Spanish) (Entertainment)</title>
+ <title>Bolivia Punto TV (1080p) (spa2)  (Spanish) (Entertainment)</title>
  <desc>BoliviaPuntoTV.bo@SD</desc>
  </programme>
  <channel id="BoliviaTV.bo@SD">
- <display-name>Bolivia TV (1080p) (spa1)  (Spanish) (General)</display-name>
+ <display-name>Bolivia TV (1080p) (spa2)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="BoliviaTV.bo@SD">
- <title>Bolivia TV (1080p) (spa1)  (Spanish) (General)</title>
+ <title>Bolivia TV (1080p) (spa2)  (Spanish) (General)</title>
  <desc>BoliviaTV.bo@SD</desc>
  </programme>
  <channel id="Bolivision.bo@LaPaz">
@@ -30184,6 +30338,13 @@
  <title>Canal 4 Teleaire (spa2)  (Spanish) (General)</title>
  <desc>Canal4Teleaire.ar@SD</desc>
  </programme>
+ <channel id="Canal4Tenerife.es@Main">
+ <display-name>Canal 4 Tenerife (spa2)  (Spanish) (Undefined)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Canal4Tenerife.es@Main">
+ <title>Canal 4 Tenerife (spa2)  (Spanish) (Undefined)</title>
+ <desc>Canal4Tenerife.es@Main</desc>
+ </programme>
  <channel id="Canal4VillaDolores.ar@SD">
  <display-name>Canal 4 Villa Dolores (spa2)  (Spanish) (General)</display-name>
  </channel>
@@ -30267,6 +30428,13 @@
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Canal6.cr@SD">
  <title>Canal 6 (Costa Rica) (720p) (spa2)  (Spanish) (General)</title>
  <desc>Canal6.cr@SD</desc>
+ </programme>
+ <channel id="Canal6.sv@SD">
+ <display-name>Canal 6 (El Salvador) (576p) (spa2)  (Spanish) (General)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Canal6.sv@SD">
+ <title>Canal 6 (El Salvador) (576p) (spa2)  (Spanish) (General)</title>
+ <desc>Canal6.sv@SD</desc>
  </programme>
  <channel id="Canal6.ni@SD">
  <display-name>Canal 6 (Nicaragua) (480p) [Not 24/7] (spa2)  (Spanish) (General)</display-name>
@@ -30458,10 +30626,10 @@
  <desc>Canal10.cr@SD</desc>
  </programme>
  <channel id="Canal10.sv@SD">
- <display-name>Canal 10 (El Salvador) (720p) (spa2)  (Spanish) (General)</display-name>
+ <display-name>Canal 10 (El Salvador) (1080p) (spa2)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Canal10.sv@SD">
- <title>Canal 10 (El Salvador) (720p) (spa2)  (Spanish) (General)</title>
+ <title>Canal 10 (El Salvador) (1080p) (spa2)  (Spanish) (General)</title>
  <desc>Canal10.sv@SD</desc>
  </programme>
  <channel id="Canal10.ni@SD">
@@ -31256,10 +31424,10 @@
  <desc>CanalMundoVision.co@SD</desc>
  </programme>
  <channel id="CanalN.pe@SD">
- <display-name>Canal N (576p) (spa2)  (Spanish) (News)</display-name>
+ <display-name>Canal N (1080p) (spa2)  (Spanish) (News)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="CanalN.pe@SD">
- <title>Canal N (576p) (spa2)  (Spanish) (News)</title>
+ <title>Canal N (1080p) (spa2)  (Spanish) (News)</title>
  <desc>CanalN.pe@SD</desc>
  </programme>
  <channel id="CanalNets.co@SD">
@@ -31340,31 +31508,31 @@
  <desc>CanalPulpoTV.ar@SD</desc>
  </programme>
  <channel id="CanalPyC.co@SD">
- <display-name>Canal PyC (720p) (spa2)  (Spanish) (News)</display-name>
+ <display-name>Canal PyC (720p) (spa3)  (Spanish) (News)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="CanalPyC.co@SD">
- <title>Canal PyC (720p) (spa2)  (Spanish) (News)</title>
+ <title>Canal PyC (720p) (spa3)  (Spanish) (News)</title>
  <desc>CanalPyC.co@SD</desc>
  </programme>
  <channel id="CanalRCN.co@SD">
- <display-name>Canal RCN (1080p) (spa2)  (Spanish) (General)</display-name>
+ <display-name>Canal RCN (1080p) (spa3)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="CanalRCN.co@SD">
- <title>Canal RCN (1080p) (spa2)  (Spanish) (General)</title>
+ <title>Canal RCN (1080p) (spa3)  (Spanish) (General)</title>
  <desc>CanalRCN.co@SD</desc>
  </programme>
  <channel id="CanalSanRoque.es@SD">
- <display-name>Canal San Roque (1080p) [Not 24/7] (spa2)  (Spanish) (General)</display-name>
+ <display-name>Canal San Roque (1080p) [Not 24/7] (spa3)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="CanalSanRoque.es@SD">
- <title>Canal San Roque (1080p) [Not 24/7] (spa2)  (Spanish) (General)</title>
+ <title>Canal San Roque (1080p) [Not 24/7] (spa3)  (Spanish) (General)</title>
  <desc>CanalSanRoque.es@SD</desc>
  </programme>
  <channel id="CanalSantaMaria.ar@SD">
- <display-name>Canal Santa Maria (360p) (spa2)  (Spanish) (Religious)</display-name>
+ <display-name>Canal Santa Maria (360p) (spa3)  (Spanish) (Religious)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="CanalSantaMaria.ar@SD">
- <title>Canal Santa Maria (360p) (spa2)  (Spanish) (Religious)</title>
+ <title>Canal Santa Maria (360p) (spa3)  (Spanish) (Religious)</title>
  <desc>CanalSantaMaria.ar@SD</desc>
  </programme>
  <channel id="CanalShowsport.ar@SD">
@@ -32137,6 +32305,13 @@
  <title>Ciudad TV Resistencia (720p) (spa3)  (Spanish) (General)</title>
  <desc>CiudadTVResistencia.ar@SD</desc>
  </programme>
+ <channel id="CiudadanoRadio.cl@SD">
+ <display-name>Ciudadano Radio (1080p) (spa3)  (Spanish) (General)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="CiudadanoRadio.cl@SD">
+ <title>Ciudadano Radio (1080p) (spa3)  (Spanish) (General)</title>
+ <desc>CiudadanoRadio.cl@SD</desc>
+ </programme>
  <channel id="CiudadesdelOcioTV.es@SD">
  <display-name>Ciudades del Ocio TV (720p) (spa3)  (Spanish) (Entertainment)</display-name>
  </channel>
@@ -32292,10 +32467,10 @@
  <desc>CodigoTV.do@HD</desc>
  </programme>
  <channel id="ColimdoTV.do@SD">
- <display-name>Colimdo TV (720p) (spa3)  (Spanish) (Sports)</display-name>
+ <display-name>Colimdo TV (1080p) (spa3)  (Spanish) (Sports)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ColimdoTV.do@SD">
- <title>Colimdo TV (720p) (spa3)  (Spanish) (Sports)</title>
+ <title>Colimdo TV (1080p) (spa3)  (Spanish) (Sports)</title>
  <desc>ColimdoTV.do@SD</desc>
  </programme>
  <channel id="Colombeia.ve@SD">
@@ -32971,38 +33146,38 @@
  <desc>DiosTeVeKids.hn@SD</desc>
  </programme>
  <channel id="DiosTvTalanga.hn@SD">
- <display-name>Dios Tv Talanga (1080p) (spa3)  (Spanish) (Religious)</display-name>
+ <display-name>Dios Tv Talanga (1080p) (spa4)  (Spanish) (Religious)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="DiosTvTalanga.hn@SD">
- <title>Dios Tv Talanga (1080p) (spa3)  (Spanish) (Religious)</title>
+ <title>Dios Tv Talanga (1080p) (spa4)  (Spanish) (Religious)</title>
  <desc>DiosTvTalanga.hn@SD</desc>
  </programme>
  <channel id="DiscoveryChannelLatinAmerica.us@Panregional">
- <display-name>Discovery Channel Latin America (1080p) (spa3)  (Spanish) (Entertainment)</display-name>
+ <display-name>Discovery Channel Latin America (1080p) (spa4)  (Spanish) (Entertainment)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="DiscoveryChannelLatinAmerica.us@Panregional">
- <title>Discovery Channel Latin America (1080p) (spa3)  (Spanish) (Entertainment)</title>
+ <title>Discovery Channel Latin America (1080p) (spa4)  (Spanish) (Entertainment)</title>
  <desc>DiscoveryChannelLatinAmerica.us@Panregional</desc>
  </programme>
  <channel id="DiscoveryChannelLatinAmerica.us@South">
- <display-name>Discovery Channel Latin America South (spa3)  (Spanish) (Entertainment)</display-name>
+ <display-name>Discovery Channel Latin America South (spa4)  (Spanish) (Entertainment)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="DiscoveryChannelLatinAmerica.us@South">
- <title>Discovery Channel Latin America South (spa3)  (Spanish) (Entertainment)</title>
+ <title>Discovery Channel Latin America South (spa4)  (Spanish) (Entertainment)</title>
  <desc>DiscoveryChannelLatinAmerica.us@South</desc>
  </programme>
  <channel id="DiscoveryHomeHealthLatinAmerica.mx@Panregional">
- <display-name>Discovery Home &amp; Health Latin America (1080p) (spa3)  (Spanish) (Lifestyle)</display-name>
+ <display-name>Discovery Home &amp; Health Latin America (1080p) (spa4)  (Spanish) (Lifestyle)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="DiscoveryHomeHealthLatinAmerica.mx@Panregional">
- <title>Discovery Home &amp; Health Latin America (1080p) (spa3)  (Spanish) (Lifestyle)</title>
+ <title>Discovery Home &amp; Health Latin America (1080p) (spa4)  (Spanish) (Lifestyle)</title>
  <desc>DiscoveryHomeHealthLatinAmerica.mx@Panregional</desc>
  </programme>
  <channel id="DiscoveryHomeHealthLatinAmerica.mx@South">
- <display-name>Discovery Home &amp; Health Latin America South (spa3)  (Spanish) (Lifestyle)</display-name>
+ <display-name>Discovery Home &amp; Health Latin America South (spa4)  (Spanish) (Lifestyle)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="DiscoveryHomeHealthLatinAmerica.mx@South">
- <title>Discovery Home &amp; Health Latin America South (spa3)  (Spanish) (Lifestyle)</title>
+ <title>Discovery Home &amp; Health Latin America South (spa4)  (Spanish) (Lifestyle)</title>
  <desc>DiscoveryHomeHealthLatinAmerica.mx@South</desc>
  </programme>
  <channel id="DiscoveryKidsLatinAmerica.us@Panregional">
@@ -33431,6 +33606,13 @@
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ElCaminoTV.sv@SD">
  <title>El Camino TV (480p) (spa4)  (Spanish) (Religious)</title>
  <desc>ElCaminoTV.sv@SD</desc>
+ </programme>
+ <channel id="ElCanaldelFutbol.ec@SD">
+ <display-name>El Canal del Futbol (576p) (spa4)  (Spanish) (Sports)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ElCanaldelFutbol.ec@SD">
+ <title>El Canal del Futbol (576p) (spa4)  (Spanish) (Sports)</title>
+ <desc>ElCanaldelFutbol.ec@SD</desc>
  </programme>
  <channel id="ElCanalFeliz.cl@SD">
  <display-name>El Canal Feliz (720p) (spa4)  (Spanish) (Entertainment)</display-name>
@@ -34035,10 +34217,10 @@
  <desc>EvolucionTV.pe@SD</desc>
  </programme>
  <channel id="EWTN.us@LatinAmerica">
- <display-name>EWTN (United States) Latin America (720p) (spa4)  (Spanish) (Religious)</display-name>
+ <display-name>EWTN (United States) Latin America (1080p) (spa4)  (Spanish) (Religious)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="EWTN.us@LatinAmerica">
- <title>EWTN (United States) Latin America (720p) (spa4)  (Spanish) (Religious)</title>
+ <title>EWTN (United States) Latin America (1080p) (spa4)  (Spanish) (Religious)</title>
  <desc>EWTN.us@LatinAmerica</desc>
  </programme>
  <channel id="EWTN.us@Spanish">
@@ -34574,45 +34756,45 @@
  <desc>GHTelevision.do@SD</desc>
  </programme>
  <channel id="GiTelevision.do@SD">
- <display-name>Gi Television (720p) [Not 24/7] (spa4)  (Spanish) (Entertainment)</display-name>
+ <display-name>Gi Television (720p) [Not 24/7] (spa5)  (Spanish) (Entertainment)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="GiTelevision.do@SD">
- <title>Gi Television (720p) [Not 24/7] (spa4)  (Spanish) (Entertainment)</title>
+ <title>Gi Television (720p) [Not 24/7] (spa5)  (Spanish) (Entertainment)</title>
  <desc>GiTelevision.do@SD</desc>
  </programme>
  <channel id="Gigavision.bo@SantaCruz">
- <display-name>Gigavision (1080p) (spa4)  (Spanish) (Undefined)</display-name>
+ <display-name>Gigavision (1080p) (spa5)  (Spanish) (Undefined)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Gigavision.bo@SantaCruz">
- <title>Gigavision (1080p) (spa4)  (Spanish) (Undefined)</title>
+ <title>Gigavision (1080p) (spa5)  (Spanish) (Undefined)</title>
  <desc>Gigavision.bo@SantaCruz</desc>
  </programme>
  <channel id="Gigavision.bo@LaPaz">
- <display-name>Gigavision La Paz (1080p) (spa4)  (Spanish) (Undefined)</display-name>
+ <display-name>Gigavision La Paz (1080p) (spa5)  (Spanish) (Undefined)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Gigavision.bo@LaPaz">
- <title>Gigavision La Paz (1080p) (spa4)  (Spanish) (Undefined)</title>
+ <title>Gigavision La Paz (1080p) (spa5)  (Spanish) (Undefined)</title>
  <desc>Gigavision.bo@LaPaz</desc>
  </programme>
  <channel id="GikTVMX.mx@SD">
- <display-name>GikTVMX (720p) (spa4)  (Spanish) (Animation) (Culture) (Entertainment)</display-name>
+ <display-name>GikTVMX (720p) (spa5)  (Spanish) (Animation) (Culture) (Entertainment)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="GikTVMX.mx@SD">
- <title>GikTVMX (720p) (spa4)  (Spanish) (Animation) (Culture) (Entertainment)</title>
+ <title>GikTVMX (720p) (spa5)  (Spanish) (Animation) (Culture) (Entertainment)</title>
  <desc>GikTVMX.mx@SD</desc>
  </programme>
  <channel id="GirasolTV.hn@SD">
- <display-name>Girasol TV (1080i) (spa4)  (Spanish) (Entertainment)</display-name>
+ <display-name>Girasol TV (1080i) (spa5)  (Spanish) (Entertainment)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="GirasolTV.hn@SD">
- <title>Girasol TV (1080i) (spa4)  (Spanish) (Entertainment)</title>
+ <title>Girasol TV (1080i) (spa5)  (Spanish) (Entertainment)</title>
  <desc>GirasolTV.hn@SD</desc>
  </programme>
  <channel id="Girovisual.cl@SD">
- <display-name>Girovisual (1080p) (spa4)  (Spanish) (Entertainment)</display-name>
+ <display-name>Girovisual (1080p) (spa5)  (Spanish) (Entertainment)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Girovisual.cl@SD">
- <title>Girovisual (1080p) (spa4)  (Spanish) (Entertainment)</title>
+ <title>Girovisual (1080p) (spa5)  (Spanish) (Entertainment)</title>
  <desc>Girovisual.cl@SD</desc>
  </programme>
  <channel id="GlobalSocialTV.do@SD">
@@ -35279,6 +35461,13 @@
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Investiga.us@LatAm">
  <title>Investiga (spa5)  (Spanish) (Series)</title>
  <desc>Investiga.us@LatAm</desc>
+ </programme>
+ <channel id="InvestigationDiscoveryLatinAmerica.us@Panregional">
+ <display-name>Investigation Discovery Latin America (1080p) (spa5)  (Spanish) (Documentary)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="InvestigationDiscoveryLatinAmerica.us@Panregional">
+ <title>Investigation Discovery Latin America (1080p) (spa5)  (Spanish) (Documentary)</title>
+ <desc>InvestigationDiscoveryLatinAmerica.us@Panregional</desc>
  </programme>
  <channel id="InvestigationDiscoveryLatinAmerica.us@South">
  <display-name>Investigation Discovery Latin America South (spa5)  (Spanish) (Documentary)</display-name>
@@ -36212,45 +36401,45 @@
  <desc>LogosTVKids.es@SD</desc>
  </programme>
  <channel id="LoretoTV.ec@SD">
- <display-name>Loreto TV (720p) (spa5)  (Spanish) (General)</display-name>
+ <display-name>Loreto TV (720p) (spa6)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="LoretoTV.ec@SD">
- <title>Loreto TV (720p) (spa5)  (Spanish) (General)</title>
+ <title>Loreto TV (720p) (spa6)  (Spanish) (General)</title>
  <desc>LoretoTV.ec@SD</desc>
  </programme>
  <channel id="LosAngelesTVRadio.py@SD">
- <display-name>Los Angeles TV Radio (spa5)  (Spanish) (Music)</display-name>
+ <display-name>Los Angeles TV Radio (spa6)  (Spanish) (Music)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="LosAngelesTVRadio.py@SD">
- <title>Los Angeles TV Radio (spa5)  (Spanish) (Music)</title>
+ <title>Los Angeles TV Radio (spa6)  (Spanish) (Music)</title>
  <desc>LosAngelesTVRadio.py@SD</desc>
  </programme>
  <channel id="LosarchivosdelFBI.us@Spain">
- <display-name>Los archivos del FBI (spa5)  (Spanish) (Series)</display-name>
+ <display-name>Los archivos del FBI (spa6)  (Spanish) (Series)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="LosarchivosdelFBI.us@Spain">
- <title>Los archivos del FBI (spa5)  (Spanish) (Series)</title>
+ <title>Los archivos del FBI (spa6)  (Spanish) (Series)</title>
  <desc>LosarchivosdelFBI.us@Spain</desc>
  </programme>
  <channel id="LosAsesinatosdeMidsomer.us@Spain">
- <display-name>Los Asesinatos de Midsomer (spa5)  (Spanish) (Series)</display-name>
+ <display-name>Los Asesinatos de Midsomer (spa6)  (Spanish) (Series)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="LosAsesinatosdeMidsomer.us@Spain">
- <title>Los Asesinatos de Midsomer (spa5)  (Spanish) (Series)</title>
+ <title>Los Asesinatos de Midsomer (spa6)  (Spanish) (Series)</title>
  <desc>LosAsesinatosdeMidsomer.us@Spain</desc>
  </programme>
  <channel id="LosSantosTV.cr@SD">
- <display-name>Los Santos TV (1080i) (spa5)  (Spanish) (General)</display-name>
+ <display-name>Los Santos TV (1080i) (spa6)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="LosSantosTV.cr@SD">
- <title>Los Santos TV (1080i) (spa5)  (Spanish) (General)</title>
+ <title>Los Santos TV (1080i) (spa6)  (Spanish) (General)</title>
  <desc>LosSantosTV.cr@SD</desc>
  </programme>
  <channel id="LotPlusTV.pe@SD">
- <display-name>LotPlus TV (720p) (spa5)  (Spanish) (General)</display-name>
+ <display-name>LotPlus TV (720p) (spa6)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="LotPlusTV.pe@SD">
- <title>LotPlus TV (720p) (spa5)  (Spanish) (General)</title>
+ <title>LotPlus TV (720p) (spa6)  (Spanish) (General)</title>
  <desc>LotPlusTV.pe@SD</desc>
  </programme>
  <channel id="LoveNature.ca@SD">
@@ -37864,52 +38053,52 @@
  <desc>OdiseaTV.cl@SD</desc>
  </programme>
  <channel id="OEPMTV.do@SD">
- <display-name>OEPM TV (720p) (spa6)  (Spanish) (Travel)</display-name>
+ <display-name>OEPM TV (720p) (spa7)  (Spanish) (Travel)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="OEPMTV.do@SD">
- <title>OEPM TV (720p) (spa6)  (Spanish) (Travel)</title>
+ <title>OEPM TV (720p) (spa7)  (Spanish) (Travel)</title>
  <desc>OEPMTV.do@SD</desc>
  </programme>
  <channel id="OlamMetroTV.ni@SD">
- <display-name>Olam Metro TV (720p) (spa6)  (Spanish) (Religious)</display-name>
+ <display-name>Olam Metro TV (720p) (spa7)  (Spanish) (Religious)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="OlamMetroTV.ni@SD">
- <title>Olam Metro TV (720p) (spa6)  (Spanish) (Religious)</title>
+ <title>Olam Metro TV (720p) (spa7)  (Spanish) (Religious)</title>
  <desc>OlamMetroTV.ni@SD</desc>
  </programme>
  <channel id="OliTV.cl@SD">
- <display-name>Oli TV (Chile) (1080p) (spa6)  (Spanish) (General)</display-name>
+ <display-name>Oli TV (Chile) (1080p) (spa7)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="OliTV.cl@SD">
- <title>Oli TV (Chile) (1080p) (spa6)  (Spanish) (General)</title>
+ <title>Oli TV (Chile) (1080p) (spa7)  (Spanish) (General)</title>
  <desc>OliTV.cl@SD</desc>
  </programme>
  <channel id="OlympicChannel.es@SD">
- <display-name>Olympic Channel (1080p) [Geo-blocked] (spa6)  (Spanish) (Sports)</display-name>
+ <display-name>Olympic Channel (1080p) [Geo-blocked] (spa7)  (Spanish) (Sports)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="OlympicChannel.es@SD">
- <title>Olympic Channel (1080p) [Geo-blocked] (spa6)  (Spanish) (Sports)</title>
+ <title>Olympic Channel (1080p) [Geo-blocked] (spa7)  (Spanish) (Sports)</title>
  <desc>OlympicChannel.es@SD</desc>
  </programme>
  <channel id="Onda15TV.es@SD">
- <display-name>Onda 15 TV (224p) (spa6)  (Spanish) (Music) (News)</display-name>
+ <display-name>Onda 15 TV (224p) (spa7)  (Spanish) (Music) (News)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Onda15TV.es@SD">
- <title>Onda 15 TV (224p) (spa6)  (Spanish) (Music) (News)</title>
+ <title>Onda 15 TV (224p) (spa7)  (Spanish) (Music) (News)</title>
  <desc>Onda15TV.es@SD</desc>
  </programme>
  <channel id="OndaAlgeciras.es@SD">
- <display-name>Onda Algeciras (576p) (spa6)  (Spanish) (General)</display-name>
+ <display-name>Onda Algeciras (576p) (spa7)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="OndaAlgeciras.es@SD">
- <title>Onda Algeciras (576p) (spa6)  (Spanish) (General)</title>
+ <title>Onda Algeciras (576p) (spa7)  (Spanish) (General)</title>
  <desc>OndaAlgeciras.es@SD</desc>
  </programme>
  <channel id="OndaCadiz.es@SD">
- <display-name>Onda Cadiz (720p) (spa6)  (Spanish) (General)</display-name>
+ <display-name>Onda Cadiz (720p) (spa7)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="OndaCadiz.es@SD">
- <title>Onda Cadiz (720p) (spa6)  (Spanish) (General)</title>
+ <title>Onda Cadiz (720p) (spa7)  (Spanish) (General)</title>
  <desc>OndaCadiz.es@SD</desc>
  </programme>
  <channel id="ONDADIGITAL.pe@SD">
@@ -39537,52 +39726,52 @@
  <desc>RadioRealpolitik.ar@SD</desc>
  </programme>
  <channel id="RadioRitmoFM.cl@SD">
- <display-name>Radio Ritmo FM (1080p) [Not 24/7] (spa7)  (Spanish) (Undefined)</display-name>
+ <display-name>Radio Ritmo FM (1080p) [Not 24/7] (spa8)  (Spanish) (Undefined)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RadioRitmoFM.cl@SD">
- <title>Radio Ritmo FM (1080p) [Not 24/7] (spa7)  (Spanish) (Undefined)</title>
+ <title>Radio Ritmo FM (1080p) [Not 24/7] (spa8)  (Spanish) (Undefined)</title>
  <desc>RadioRitmoFM.cl@SD</desc>
  </programme>
  <channel id="RadioRumbaTV.pe@SD">
- <display-name>Radio Rumba TV (720p) (spa7)  (Spanish) (Music)</display-name>
+ <display-name>Radio Rumba TV (720p) (spa8)  (Spanish) (Music)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RadioRumbaTV.pe@SD">
- <title>Radio Rumba TV (720p) (spa7)  (Spanish) (Music)</title>
+ <title>Radio Rumba TV (720p) (spa8)  (Spanish) (Music)</title>
  <desc>RadioRumbaTV.pe@SD</desc>
  </programme>
  <channel id="RadioSanBorjaTV.pe@SD">
- <display-name>Radio San Borja TV (1080p) (spa7)  (Spanish) (Music)</display-name>
+ <display-name>Radio San Borja TV (1080p) (spa8)  (Spanish) (Music)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RadioSanBorjaTV.pe@SD">
- <title>Radio San Borja TV (1080p) (spa7)  (Spanish) (Music)</title>
+ <title>Radio San Borja TV (1080p) (spa8)  (Spanish) (Music)</title>
  <desc>RadioSanBorjaTV.pe@SD</desc>
  </programme>
  <channel id="RadioSanCristobal887FM.py@SD">
- <display-name>Radio San Cristobal 88.7 FM (spa7)  (Spanish) (Music)</display-name>
+ <display-name>Radio San Cristobal 88.7 FM (spa8)  (Spanish) (Music)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RadioSanCristobal887FM.py@SD">
- <title>Radio San Cristobal 88.7 FM (spa7)  (Spanish) (Music)</title>
+ <title>Radio San Cristobal 88.7 FM (spa8)  (Spanish) (Music)</title>
  <desc>RadioSanCristobal887FM.py@SD</desc>
  </programme>
  <channel id="RadioSublimeGraciaTV.ar@SD">
- <display-name>Radio Sublime Gracia TV (720p) (spa7)  (Spanish) (Religious)</display-name>
+ <display-name>Radio Sublime Gracia TV (720p) (spa8)  (Spanish) (Religious)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RadioSublimeGraciaTV.ar@SD">
- <title>Radio Sublime Gracia TV (720p) (spa7)  (Spanish) (Religious)</title>
+ <title>Radio Sublime Gracia TV (720p) (spa8)  (Spanish) (Religious)</title>
  <desc>RadioSublimeGraciaTV.ar@SD</desc>
  </programme>
  <channel id="RadioSuyaiTV.cl@HD">
- <display-name>Radio Suyai TV (1080p) (spa7)  (Spanish) (Culture) (Music)</display-name>
+ <display-name>Radio Suyai TV (1080p) (spa8)  (Spanish) (Culture) (Music)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RadioSuyaiTV.cl@HD">
- <title>Radio Suyai TV (1080p) (spa7)  (Spanish) (Culture) (Music)</title>
+ <title>Radio Suyai TV (1080p) (spa8)  (Spanish) (Culture) (Music)</title>
  <desc>RadioSuyaiTV.cl@HD</desc>
  </programme>
  <channel id="RadioTelevisionMarbella.es@SD">
- <display-name>Radio Television Marbella (720p) (spa7)  (Spanish) (Undefined)</display-name>
+ <display-name>Radio Television Marbella (720p) (spa8)  (Spanish) (Undefined)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RadioTelevisionMarbella.es@SD">
- <title>Radio Television Marbella (720p) (spa7)  (Spanish) (Undefined)</title>
+ <title>Radio Television Marbella (720p) (spa8)  (Spanish) (Undefined)</title>
  <desc>RadioTelevisionMarbella.es@SD</desc>
  </programme>
  <channel id="RadioTropical.pe@SD">
@@ -41189,52 +41378,52 @@
  <desc>SURTV.cl@SD</desc>
  </programme>
  <channel id="SurTV.do@SD">
- <display-name>Sur TV (720p) [Not 24/7] (spa8)  (Spanish) (General)</display-name>
+ <display-name>Sur TV (720p) [Not 24/7] (spa9)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="SurTV.do@SD">
- <title>Sur TV (720p) [Not 24/7] (spa8)  (Spanish) (General)</title>
+ <title>Sur TV (720p) [Not 24/7] (spa9)  (Spanish) (General)</title>
  <desc>SurTV.do@SD</desc>
  </programme>
  <channel id="SURTVItapua.py@SD">
- <display-name>SUR TV Itapua (spa8)  (Spanish) (General)</display-name>
+ <display-name>SUR TV Itapua (spa9)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="SURTVItapua.py@SD">
- <title>SUR TV Itapua (spa8)  (Spanish) (General)</title>
+ <title>SUR TV Itapua (spa9)  (Spanish) (General)</title>
  <desc>SURTVItapua.py@SD</desc>
  </programme>
  <channel id="SuramTV.co@SD">
- <display-name>Suram TV (720p) (spa8)  (Spanish) (General)</display-name>
+ <display-name>Suram TV (720p) (spa9)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="SuramTV.co@SD">
- <title>Suram TV (720p) (spa8)  (Spanish) (General)</title>
+ <title>Suram TV (720p) (spa9)  (Spanish) (General)</title>
  <desc>SuramTV.co@SD</desc>
  </programme>
  <channel id="SurenaTV.cl@SD">
- <display-name>Surena TV (spa8)  (Spanish) (General)</display-name>
+ <display-name>Surena TV (spa9)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="SurenaTV.cl@SD">
- <title>Surena TV (spa8)  (Spanish) (General)</title>
+ <title>Surena TV (spa9)  (Spanish) (General)</title>
  <desc>SurenaTV.cl@SD</desc>
  </programme>
  <channel id="SuyaiTV.cl@HD">
- <display-name>Suyai TV (1080p) (spa8)  (Spanish) (Culture)</display-name>
+ <display-name>Suyai TV (1080p) (spa9)  (Spanish) (Culture)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="SuyaiTV.cl@HD">
- <title>Suyai TV (1080p) (spa8)  (Spanish) (Culture)</title>
+ <title>Suyai TV (1080p) (spa9)  (Spanish) (Culture)</title>
  <desc>SuyaiTV.cl@HD</desc>
  </programme>
  <channel id="SuyapaTV.hn@SD">
- <display-name>Suyapa TV (1080p) (spa8)  (Spanish) (Religious)</display-name>
+ <display-name>Suyapa TV (1080p) (spa9)  (Spanish) (Religious)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="SuyapaTV.hn@SD">
- <title>Suyapa TV (1080p) (spa8)  (Spanish) (Religious)</title>
+ <title>Suyapa TV (1080p) (spa9)  (Spanish) (Religious)</title>
  <desc>SuyapaTV.hn@SD</desc>
  </programme>
  <channel id="SVPlus.sv@SD">
- <display-name>SV+ (720p) (spa8)  (Spanish) (General)</display-name>
+ <display-name>SV+ (720p) (spa9)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="SVPlus.sv@SD">
- <title>SV+ (720p) (spa8)  (Spanish) (General)</title>
+ <title>SV+ (720p) (spa9)  (Spanish) (General)</title>
  <desc>SVPlus.sv@SD</desc>
  </programme>
  <channel id="T5Satelital.ar@SD">
@@ -41943,6 +42132,13 @@
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TelemicroInternacional.do@SD">
  <title>Telemicro Internacional (720p) (spa9)  (Spanish) (Undefined)</title>
  <desc>TelemicroInternacional.do@SD</desc>
+ </programme>
+ <channel id="Telemino.es@SD">
+ <display-name>Telemino (1080p) (spa9)  (Spanish) (General)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Telemino.es@SD">
+ <title>Telemino (1080p) (spa9)  (Spanish) (General)</title>
+ <desc>Telemino.es@SD</desc>
  </programme>
  <channel id="TelemundoAlDia.us@HD">
  <display-name>Telemundo Al Dia (720p) (spa9)  (Spanish) (General)</display-name>
@@ -42799,59 +42995,59 @@
  <desc>Totovision.gt@SD</desc>
  </programme>
  <channel id="TourSpotTV.do@HD">
- <display-name>Tour Spot TV (1280p) [Not 24/7] (spa9)  (Spanish) (Sports)</display-name>
+ <display-name>Tour Spot TV (1280p) [Not 24/7] (spa10)  (Spanish) (Sports)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TourSpotTV.do@HD">
- <title>Tour Spot TV (1280p) [Not 24/7] (spa9)  (Spanish) (Sports)</title>
+ <title>Tour Spot TV (1280p) [Not 24/7] (spa10)  (Spanish) (Sports)</title>
  <desc>TourSpotTV.do@HD</desc>
  </programme>
  <channel id="TransMedia.bo@SD">
- <display-name>TransMedia (720p) (spa9)  (Spanish) (General)</display-name>
+ <display-name>TransMedia (720p) (spa10)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TransMedia.bo@SD">
- <title>TransMedia (720p) (spa9)  (Spanish) (General)</title>
+ <title>TransMedia (720p) (spa10)  (Spanish) (General)</title>
  <desc>TransMedia.bo@SD</desc>
  </programme>
  <channel id="TransmediaTelevisionMorelia.mx@SD">
- <display-name>Transmedia Television Morelia (614p) [Geo-blocked] (spa9)  (Spanish) (Undefined)</display-name>
+ <display-name>Transmedia Television Morelia (614p) [Geo-blocked] (spa10)  (Spanish) (Undefined)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TransmediaTelevisionMorelia.mx@SD">
- <title>Transmedia Television Morelia (614p) [Geo-blocked] (spa9)  (Spanish) (Undefined)</title>
+ <title>Transmedia Television Morelia (614p) [Geo-blocked] (spa10)  (Spanish) (Undefined)</title>
  <desc>TransmediaTelevisionMorelia.mx@SD</desc>
  </programme>
  <channel id="TRCTV.mx@SD">
- <display-name>TRC TV (720p) (spa9)  (Spanish) (Undefined)</display-name>
+ <display-name>TRC TV (720p) (spa10)  (Spanish) (Undefined)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TRCTV.mx@SD">
- <title>TRC TV (720p) (spa9)  (Spanish) (Undefined)</title>
+ <title>TRC TV (720p) (spa10)  (Spanish) (Undefined)</title>
  <desc>TRCTV.mx@SD</desc>
  </programme>
  <channel id="Trece.co@SD">
- <display-name>Trece (Colombia) (1080p) (spa9)  (Spanish) (General)</display-name>
+ <display-name>Trece (Colombia) (1080p) (spa10)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Trece.co@SD">
- <title>Trece (Colombia) (1080p) (spa9)  (Spanish) (General)</title>
+ <title>Trece (Colombia) (1080p) (spa10)  (Spanish) (General)</title>
  <desc>Trece.co@SD</desc>
  </programme>
  <channel id="Trece.py@SD">
- <display-name>Trece (Paraguay) (spa9)  (Spanish) (General)</display-name>
+ <display-name>Trece (Paraguay) (spa10)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Trece.py@SD">
- <title>Trece (Paraguay) (spa9)  (Spanish) (General)</title>
+ <title>Trece (Paraguay) (spa10)  (Spanish) (General)</title>
  <desc>Trece.py@SD</desc>
  </programme>
  <channel id="Trece.es@SD">
- <display-name>Trece (Spain) (576p) (spa9)  (Spanish) (Religious)</display-name>
+ <display-name>Trece (Spain) (576p) (spa10)  (Spanish) (Religious)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Trece.es@SD">
- <title>Trece (Spain) (576p) (spa9)  (Spanish) (Religious)</title>
+ <title>Trece (Spain) (576p) (spa10)  (Spanish) (Religious)</title>
  <desc>Trece.es@SD</desc>
  </programme>
  <channel id="TribunaTV.sv@SD">
- <display-name>Tribuna TV (720p) [Not 24/7] (spa9)  (Spanish) (News)</display-name>
+ <display-name>Tribuna TV (720p) [Not 24/7] (spa10)  (Spanish) (News)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TribunaTV.sv@SD">
- <title>Tribuna TV (720p) [Not 24/7] (spa9)  (Spanish) (News)</title>
+ <title>Tribuna TV (720p) [Not 24/7] (spa10)  (Spanish) (News)</title>
  <desc>TribunaTV.sv@SD</desc>
  </programme>
  <channel id="Triunfo969FM.pr@SD">
@@ -43799,13 +43995,6 @@
  <title>TVN (Dominican Republic) (1080p) [Not 24/7] (spa10)  (Spanish) (General)</title>
  <desc>TVN.do@HD</desc>
  </programme>
- <channel id="TVN.pa@SD">
- <display-name>TVN (Panama) (720p) (spa10)  (Spanish) (General)</display-name>
- </channel>
- <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TVN.pa@SD">
- <title>TVN (Panama) (720p) (spa10)  (Spanish) (General)</title>
- <desc>TVN.pa@SD</desc>
- </programme>
  <channel id="TVO.do@SD">
  <display-name>TVO (720p) [Not 24/7] (spa10)  (Spanish) (General)</display-name>
  </channel>
@@ -44465,52 +44654,52 @@
  <desc>VeaCanal.gt@SD</desc>
  </programme>
  <channel id="VegaTeve.do@SD">
- <display-name>Vega Teve (720p) [Not 24/7] (spa10)  (Spanish) (General)</display-name>
+ <display-name>Vega Teve (720p) [Not 24/7] (spa11)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="VegaTeve.do@SD">
- <title>Vega Teve (720p) [Not 24/7] (spa10)  (Spanish) (General)</title>
+ <title>Vega Teve (720p) [Not 24/7] (spa11)  (Spanish) (General)</title>
  <desc>VegaTeve.do@SD</desc>
  </programme>
  <channel id="VegavisionCanal18.do@SD">
- <display-name>Vegavision Canal 18 (1080p) [Not 24/7] (spa10)  (Spanish) (General)</display-name>
+ <display-name>Vegavision Canal 18 (1080p) [Not 24/7] (spa11)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="VegavisionCanal18.do@SD">
- <title>Vegavision Canal 18 (1080p) [Not 24/7] (spa10)  (Spanish) (General)</title>
+ <title>Vegavision Canal 18 (1080p) [Not 24/7] (spa11)  (Spanish) (General)</title>
  <desc>VegavisionCanal18.do@SD</desc>
  </programme>
  <channel id="Venevision.ve@SD">
- <display-name>Venevision (576p) (spa10)  (Spanish) (General)</display-name>
+ <display-name>Venevision (576p) (spa11)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Venevision.ve@SD">
- <title>Venevision (576p) (spa10)  (Spanish) (General)</title>
+ <title>Venevision (576p) (spa11)  (Spanish) (General)</title>
  <desc>Venevision.ve@SD</desc>
  </programme>
  <channel id="VenevisionInternacional.ve@SD">
- <display-name>Venevision Internacional (720p) (spa10)  (Spanish) (General)</display-name>
+ <display-name>Venevision Internacional (720p) (spa11)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="VenevisionInternacional.ve@SD">
- <title>Venevision Internacional (720p) (spa10)  (Spanish) (General)</title>
+ <title>Venevision Internacional (720p) (spa11)  (Spanish) (General)</title>
  <desc>VenevisionInternacional.ve@SD</desc>
  </programme>
  <channel id="VenezolanadeTelevision.ve@SD">
- <display-name>Venezolana de Television (480p) (spa10)  (Spanish) (General)</display-name>
+ <display-name>Venezolana de Television (480p) (spa11)  (Spanish) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="VenezolanadeTelevision.ve@SD">
- <title>Venezolana de Television (480p) (spa10)  (Spanish) (General)</title>
+ <title>Venezolana de Television (480p) (spa11)  (Spanish) (General)</title>
  <desc>VenezolanadeTelevision.ve@SD</desc>
  </programme>
  <channel id="VentdelnordTV.es@SD">
- <display-name>Ventdelnord TV (404p) (spa10)  (Spanish) (Undefined)</display-name>
+ <display-name>Ventdelnord TV (404p) (spa11)  (Spanish) (Undefined)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="VentdelnordTV.es@SD">
- <title>Ventdelnord TV (404p) (spa10)  (Spanish) (Undefined)</title>
+ <title>Ventdelnord TV (404p) (spa11)  (Spanish) (Undefined)</title>
  <desc>VentdelnordTV.es@SD</desc>
  </programme>
  <channel id="VenusMedia.py@SD">
- <display-name>Venus Media (1080p) (spa10)  (Spanish) (Music)</display-name>
+ <display-name>Venus Media (1080p) (spa11)  (Spanish) (Music)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="VenusMedia.py@SD">
- <title>Venus Media (1080p) (spa10)  (Spanish) (Music)</title>
+ <title>Venus Media (1080p) (spa11)  (Spanish) (Music)</title>
  <desc>VenusMedia.py@SD</desc>
  </programme>
  <channel id="VepacoTV.ve@SD">
@@ -46991,61 +47180,12 @@
  <title>Record News (720p) (por2)  (Portuguese) (News)</title>
  <desc>RecordNews.br@SD</desc>
  </programme>
- <channel id="RecordRS.br@SD">
- <display-name>Record RS (720p) [Geo-blocked] (por2)  (Portuguese) (General)</display-name>
- </channel>
- <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RecordRS.br@SD">
- <title>Record RS (720p) [Geo-blocked] (por2)  (Portuguese) (General)</title>
- <desc>RecordRS.br@SD</desc>
- </programme>
- <channel id="RecordTVBelem.br@SD">
- <display-name>RecordTV Belem (720p) [Geo-blocked] (por2)  (Portuguese) (General)</display-name>
- </channel>
- <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RecordTVBelem.br@SD">
- <title>RecordTV Belem (720p) [Geo-blocked] (por2)  (Portuguese) (General)</title>
- <desc>RecordTVBelem.br@SD</desc>
- </programme>
- <channel id="RecordTVBrasilia.br@SD">
- <display-name>RecordTV Brasilia (720p) [Geo-blocked] (por2)  (Portuguese) (General)</display-name>
- </channel>
- <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RecordTVBrasilia.br@SD">
- <title>RecordTV Brasilia (720p) [Geo-blocked] (por2)  (Portuguese) (General)</title>
- <desc>RecordTVBrasilia.br@SD</desc>
- </programme>
- <channel id="RecordTVGoias.br@SD">
- <display-name>RecordTV Goias (720p) [Geo-blocked] (por2)  (Portuguese) (General)</display-name>
- </channel>
- <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RecordTVGoias.br@SD">
- <title>RecordTV Goias (720p) [Geo-blocked] (por2)  (Portuguese) (General)</title>
- <desc>RecordTVGoias.br@SD</desc>
- </programme>
  <channel id="RecordTVInteriorSP.br@SD">
  <display-name>RecordTV Interior SP (por2)  (Portuguese) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RecordTVInteriorSP.br@SD">
  <title>RecordTV Interior SP (por2)  (Portuguese) (General)</title>
  <desc>RecordTVInteriorSP.br@SD</desc>
- </programme>
- <channel id="RecordTVItapoan.br@SD">
- <display-name>RecordTV Itapoan (720p) [Geo-blocked] (por2)  (Portuguese) (General)</display-name>
- </channel>
- <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RecordTVItapoan.br@SD">
- <title>RecordTV Itapoan (720p) [Geo-blocked] (por2)  (Portuguese) (General)</title>
- <desc>RecordTVItapoan.br@SD</desc>
- </programme>
- <channel id="RecordTVRio.br@SD">
- <display-name>RecordTV Rio (720p) [Geo-blocked] (por2)  (Portuguese) (General)</display-name>
- </channel>
- <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RecordTVRio.br@SD">
- <title>RecordTV Rio (720p) [Geo-blocked] (por2)  (Portuguese) (General)</title>
- <desc>RecordTVRio.br@SD</desc>
- </programme>
- <channel id="RecordTVSaoPaulo.br@SD">
- <display-name>RecordTV Sao Paulo (720p) [Geo-blocked] (por2)  (Portuguese) (General)</display-name>
- </channel>
- <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RecordTVSaoPaulo.br@SD">
- <title>RecordTV Sao Paulo (720p) [Geo-blocked] (por2)  (Portuguese) (General)</title>
- <desc>RecordTVSaoPaulo.br@SD</desc>
  </programme>
  <channel id="RedBullTV.at@BR">
  <display-name>Red Bull TV BR (1080p) (por2)  (Portuguese) (Outdoor) (Sports)</display-name>
@@ -48455,52 +48595,52 @@
  <desc>TVitape.br@SD</desc>
  </programme>
  <channel id="TVLatinaSat.br@HD">
- <display-name>TVLatinaSat (720p) (por3)  (Portuguese) (General)</display-name>
+ <display-name>TVLatinaSat (720p) (por2)  (Portuguese) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TVLatinaSat.br@HD">
- <title>TVLatinaSat (720p) (por3)  (Portuguese) (General)</title>
+ <title>TVLatinaSat (720p) (por2)  (Portuguese) (General)</title>
  <desc>TVLatinaSat.br@HD</desc>
  </programme>
  <channel id="TVM.mz@SD">
- <display-name>TVM (Mozambique) (480p) (por3)  (Portuguese) (General)</display-name>
+ <display-name>TVM (Mozambique) (480p) (por2)  (Portuguese) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TVM.mz@SD">
- <title>TVM (Mozambique) (480p) (por3)  (Portuguese) (General)</title>
+ <title>TVM (Mozambique) (480p) (por2)  (Portuguese) (General)</title>
  <desc>TVM.mz@SD</desc>
  </programme>
  <channel id="TVMInternacional.mz@SD">
- <display-name>TVM Internacional (480p) [Not 24/7] (por3)  (Portuguese) (General)</display-name>
+ <display-name>TVM Internacional (480p) [Not 24/7] (por2)  (Portuguese) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TVMInternacional.mz@SD">
- <title>TVM Internacional (480p) [Not 24/7] (por3)  (Portuguese) (General)</title>
+ <title>TVM Internacional (480p) [Not 24/7] (por2)  (Portuguese) (General)</title>
  <desc>TVMInternacional.mz@SD</desc>
  </programme>
  <channel id="TVMaticComedy.br@SD">
- <display-name>TVMatic Comedy (720p) (por3)  (Portuguese) (Comedy)</display-name>
+ <display-name>TVMatic Comedy (720p) (por2)  (Portuguese) (Comedy)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TVMaticComedy.br@SD">
- <title>TVMatic Comedy (720p) (por3)  (Portuguese) (Comedy)</title>
+ <title>TVMatic Comedy (720p) (por2)  (Portuguese) (Comedy)</title>
  <desc>TVMaticComedy.br@SD</desc>
  </programme>
  <channel id="TVMaticCrafts.br@SD">
- <display-name>TVMatic Crafts (720p) (por3)  (Portuguese) (Undefined)</display-name>
+ <display-name>TVMatic Crafts (720p) (por2)  (Portuguese) (Undefined)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TVMaticCrafts.br@SD">
- <title>TVMatic Crafts (720p) (por3)  (Portuguese) (Undefined)</title>
+ <title>TVMatic Crafts (720p) (por2)  (Portuguese) (Undefined)</title>
  <desc>TVMaticCrafts.br@SD</desc>
  </programme>
  <channel id="TVMaticFacebook.br@SD">
- <display-name>TVMatic Facebook (720p) (por3)  (Portuguese) (Undefined)</display-name>
+ <display-name>TVMatic Facebook (720p) (por2)  (Portuguese) (Undefined)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TVMaticFacebook.br@SD">
- <title>TVMatic Facebook (720p) (por3)  (Portuguese) (Undefined)</title>
+ <title>TVMatic Facebook (720p) (por2)  (Portuguese) (Undefined)</title>
  <desc>TVMaticFacebook.br@SD</desc>
  </programme>
  <channel id="TVMaticFight.br@SD">
- <display-name>TVMatic Fight (720p) (por3)  (Portuguese) (Sports)</display-name>
+ <display-name>TVMatic Fight (720p) (por2)  (Portuguese) (Sports)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TVMaticFight.br@SD">
- <title>TVMatic Fight (720p) (por3)  (Portuguese) (Sports)</title>
+ <title>TVMatic Fight (720p) (por2)  (Portuguese) (Sports)</title>
  <desc>TVMaticFight.br@SD</desc>
  </programme>
  <channel id="TVMaticFunny.br@SD">
@@ -51100,6 +51240,13 @@
  <title>7 Info (fra1)  (French) (News)</title>
  <desc>7Info.ci@SD</desc>
  </programme>
+ <channel id="13emeRue.fr@SD">
+ <display-name>13eme Rue (1080p) (fra1)  (French) (Entertainment)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="13emeRue.fr@SD">
+ <title>13eme Rue (1080p) (fra1)  (French) (Entertainment)</title>
+ <desc>13emeRue.fr@SD</desc>
+ </programme>
  <channel id="20MinutesTV.fr@SD">
  <display-name>20 Minutes TV (1080p) (fra1)  (French) (General)</display-name>
  </channel>
@@ -51591,10 +51738,10 @@
  <desc>Canal3.bf@SD</desc>
  </programme>
  <channel id="Canal9.ch@SD">
- <display-name>Canal 9 (1080p) (fra1)  (French) (Undefined)</display-name>
+ <display-name>Canal 9 (Switzerland) (1080p) (fra1)  (French) (Undefined)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Canal9.ch@SD">
- <title>Canal 9 (1080p) (fra1)  (French) (Undefined)</title>
+ <title>Canal 9 (Switzerland) (1080p) (fra1)  (French) (Undefined)</title>
  <desc>Canal9.ch@SD</desc>
  </programme>
  <channel id="CanalJ.fr@SD">
@@ -51981,6 +52128,13 @@
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="DiscoveryChannel.fr@SD">
  <title>Discovery Channel (France) (fra1)  (French) (Entertainment)</title>
  <desc>DiscoveryChannel.fr@SD</desc>
+ </programme>
+ <channel id="DisneyChannel.be@SD">
+ <display-name>Disney Channel (Belgium) (fra1)  (French) (Kids)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="DisneyChannel.be@SD">
+ <title>Disney Channel (Belgium) (fra1)  (French) (Kids)</title>
+ <desc>DisneyChannel.be@SD</desc>
  </programme>
  <channel id="DisneyChannel.fr@SD">
  <display-name>Disney Channel (France) (fra1)  (French) (Kids)</display-name>
@@ -52648,17 +52802,17 @@
  <desc>KemetTV.cm@SD</desc>
  </programme>
  <channel id="Kin24.cd@SD">
- <display-name>Kin24 (fra1)  (French) (News)</display-name>
+ <display-name>Kin24 (fra2)  (French) (News)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Kin24.cd@SD">
- <title>Kin24 (fra1)  (French) (News)</title>
+ <title>Kin24 (fra2)  (French) (News)</title>
  <desc>Kin24.cd@SD</desc>
  </programme>
  <channel id="KozoomTV.fr@SD">
- <display-name>Kozoom TV (1080p) (fra1)  (French) (Sports)</display-name>
+ <display-name>Kozoom TV (1080p) (fra2)  (French) (Sports)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="KozoomTV.fr@SD">
- <title>Kozoom TV (1080p) (fra1)  (French) (Sports)</title>
+ <title>Kozoom TV (1080p) (fra2)  (French) (Sports)</title>
  <desc>KozoomTV.fr@SD</desc>
  </programme>
  <channel id="KTO.fr@SD">
@@ -54026,13 +54180,6 @@
  <title>TNH (720p) (fra2)  (French) (General)</title>
  <desc>TNH.ht@SD</desc>
  </programme>
- <channel id="TNTV.pf@SD">
- <display-name>TNTV (720p) [Not 24/7] (fra2)  (French) (General)</display-name>
- </channel>
- <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TNTV.pf@SD">
- <title>TNTV (720p) [Not 24/7] (fra2)  (French) (General)</title>
- <desc>TNTV.pf@SD</desc>
- </programme>
  <channel id="ToutlemondedetesteChris.de@FR">
  <display-name>Tout le monde deteste Chris (fra2)  (French) (Series)</display-name>
  </channel>
@@ -54209,10 +54356,10 @@
  <desc>TV2.dz@SD</desc>
  </programme>
  <channel id="TV3V.fr@SD">
- <display-name>TV3V (720p) (fra2)  (French) (General)</display-name>
+ <display-name>TV3V (720p) (fra3)  (French) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="TV3V.fr@SD">
- <title>TV3V (720p) (fra2)  (French) (General)</title>
+ <title>TV3V (720p) (fra3)  (French) (General)</title>
  <desc>TV3V.fr@SD</desc>
  </programme>
  <channel id="TV5MondeAfrica.fr@SD">
@@ -54614,13 +54761,6 @@
  <title>555 (720p) (rus1)  (Russian) (General)</title>
  <desc>555.ru@SD</desc>
  </programme>
- <channel id="PlusTV.by@SD">
- <display-name>+TV (576p) [Geo-blocked] (rus1)  (Russian) (General)</display-name>
- </channel>
- <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="PlusTV.by@SD">
- <title>+TV (576p) [Geo-blocked] (rus1)  (Russian) (General)</title>
- <desc>PlusTV.by@SD</desc>
- </programme>
  <channel id="black.ru@SD">
  <display-name>.black (576p) (rus1)  (Russian) (Entertainment)</display-name>
  </channel>
@@ -54648,6 +54788,13 @@
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="scifi.ru@SD">
  <title>.sci-fi (576p) (rus1)  (Russian) (Science)</title>
  <desc>scifi.ru@SD</desc>
+ </programme>
+ <channel id="PlusTV.by@SD">
+ <display-name>+TV (576p) [Geo-blocked] (rus1)  (Russian) (General)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="PlusTV.by@SD">
+ <title>+TV (576p) [Geo-blocked] (rus1)  (Russian) (General)</title>
+ <desc>PlusTV.by@SD</desc>
  </programme>
  <channel id="A1.ru@SD">
  <display-name>A1 (576p) (rus1)  (Russian) (Music)</display-name>
@@ -54739,6 +54886,216 @@
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="AnimalPlanet.ru@SD">
  <title>Animal Planet (Russia) (1080p) (rus1)  (Russian) (Documentary)</title>
  <desc>AnimalPlanet.ru@SD</desc>
+ </programme>
+ <channel id="ANTENNA70sMovies.ru@HD">
+ <display-name>ANTENNA 70s Movies (rus1)  (Russian) (Classic)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNA70sMovies.ru@HD">
+ <title>ANTENNA 70s Movies (rus1)  (Russian) (Classic)</title>
+ <desc>ANTENNA70sMovies.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNA80sMovies.ru@HD">
+ <display-name>ANTENNA 80s Movies (rus1)  (Russian) (Classic)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNA80sMovies.ru@HD">
+ <title>ANTENNA 80s Movies (rus1)  (Russian) (Classic)</title>
+ <desc>ANTENNA80sMovies.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNA2000sMovies.ru@HD">
+ <display-name>ANTENNA 2000s Movies (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNA2000sMovies.ru@HD">
+ <title>ANTENNA 2000s Movies (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNA2000sMovies.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAActionComedy.ru@HD">
+ <display-name>ANTENNA Action Comedy (rus1)  (Russian) (Comedy)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAActionComedy.ru@HD">
+ <title>ANTENNA Action Comedy (rus1)  (Russian) (Comedy)</title>
+ <desc>ANTENNAActionComedy.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAAdventure.ru@HD">
+ <display-name>ANTENNA Adventure (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAAdventure.ru@HD">
+ <title>ANTENNA Adventure (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNAAdventure.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAAmoral.ru@HD">
+ <display-name>ANTENNA Amoral (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAAmoral.ru@HD">
+ <title>ANTENNA Amoral (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNAAmoral.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAAnime.ru@HD">
+ <display-name>ANTENNA Anime (rus1)  (Russian) (Animation)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAAnime.ru@HD">
+ <title>ANTENNA Anime (rus1)  (Russian) (Animation)</title>
+ <desc>ANTENNAAnime.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNACartoons.ru@HD">
+ <display-name>ANTENNA Cartoons (rus1)  (Russian) (Animation)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNACartoons.ru@HD">
+ <title>ANTENNA Cartoons (rus1)  (Russian) (Animation)</title>
+ <desc>ANTENNACartoons.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAChinaHongKong.ru@HD">
+ <display-name>ANTENNA China &amp; Hong Kong (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAChinaHongKong.ru@HD">
+ <title>ANTENNA China &amp; Hong Kong (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNAChinaHongKong.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAComedy.ru@HD">
+ <display-name>ANTENNA Comedy (rus1)  (Russian) (Comedy)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAComedy.ru@HD">
+ <title>ANTENNA Comedy (rus1)  (Russian) (Comedy)</title>
+ <desc>ANTENNAComedy.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNACrime.ru@HD">
+ <display-name>ANTENNA Crime (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNACrime.ru@HD">
+ <title>ANTENNA Crime (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNACrime.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNADetective.ru@HD">
+ <display-name>ANTENNA Detective (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNADetective.ru@HD">
+ <title>ANTENNA Detective (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNADetective.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNADisasterMovies.ru@HD">
+ <display-name>ANTENNA Disaster Movies (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNADisasterMovies.ru@HD">
+ <title>ANTENNA Disaster Movies (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNADisasterMovies.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAEpicsLegends.ru@HD">
+ <display-name>ANTENNA Epics &amp; Legends (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAEpicsLegends.ru@HD">
+ <title>ANTENNA Epics &amp; Legends (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNAEpicsLegends.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAFamily.ru@HD">
+ <display-name>ANTENNA Family (rus1)  (Russian) (Family)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAFamily.ru@HD">
+ <title>ANTENNA Family (rus1)  (Russian) (Family)</title>
+ <desc>ANTENNAFamily.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAFantasy.ru@HD">
+ <display-name>ANTENNA Fantasy (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAFantasy.ru@HD">
+ <title>ANTENNA Fantasy (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNAFantasy.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAGermanCinema.ru@HD">
+ <display-name>ANTENNA German Cinema (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAGermanCinema.ru@HD">
+ <title>ANTENNA German Cinema (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNAGermanCinema.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAHistoryMovies.ru@HD">
+ <display-name>ANTENNA History Movies (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAHistoryMovies.ru@HD">
+ <title>ANTENNA History Movies (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNAHistoryMovies.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAHollywoodClassics.ru@HD">
+ <display-name>ANTENNA Hollywood Classics (rus1)  (Russian) (Classic)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAHollywoodClassics.ru@HD">
+ <title>ANTENNA Hollywood Classics (rus1)  (Russian) (Classic)</title>
+ <desc>ANTENNAHollywoodClassics.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAHorror.ru@HD">
+ <display-name>ANTENNA Horror (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAHorror.ru@HD">
+ <title>ANTENNA Horror (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNAHorror.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAHorrorComedy.ru@HD">
+ <display-name>ANTENNA Horror Comedy (rus1)  (Russian) (Comedy)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAHorrorComedy.ru@HD">
+ <title>ANTENNA Horror Comedy (rus1)  (Russian) (Comedy)</title>
+ <desc>ANTENNAHorrorComedy.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAKids.ru@HD">
+ <display-name>ANTENNA Kids (rus1)  (Russian) (Kids)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAKids.ru@HD">
+ <title>ANTENNA Kids (rus1)  (Russian) (Kids)</title>
+ <desc>ANTENNAKids.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAKoreanCinema.ru@HD">
+ <display-name>ANTENNA Korean Cinema (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAKoreanCinema.ru@HD">
+ <title>ANTENNA Korean Cinema (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNAKoreanCinema.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAMafiaGangsters.ru@HD">
+ <display-name>ANTENNA Mafia &amp; Gangsters (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAMafiaGangsters.ru@HD">
+ <title>ANTENNA Mafia &amp; Gangsters (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNAMafiaGangsters.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAMartialArts.ru@HD">
+ <display-name>ANTENNA Martial Arts (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAMartialArts.ru@HD">
+ <title>ANTENNA Martial Arts (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNAMartialArts.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAMonstersZombies.ru@HD">
+ <display-name>ANTENNA Monsters &amp; Zombies (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAMonstersZombies.ru@HD">
+ <title>ANTENNA Monsters &amp; Zombies (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNAMonstersZombies.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNANewReleases.ru@HD">
+ <display-name>ANTENNA New Releases (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNANewReleases.ru@HD">
+ <title>ANTENNA New Releases (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNANewReleases.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNANoir.ru@HD">
+ <display-name>ANTENNA Noir (rus1)  (Russian) (Classic)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNANoir.ru@HD">
+ <title>ANTENNA Noir (rus1)  (Russian) (Classic)</title>
+ <desc>ANTENNANoir.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAWar.ru@HD">
+ <display-name>ANTENNA War (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAWar.ru@HD">
+ <title>ANTENNA War (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNAWar.ru@HD</desc>
+ </programme>
+ <channel id="ANTENNAWesterns.ru@HD">
+ <display-name>ANTENNA Westerns (rus1)  (Russian) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ANTENNAWesterns.ru@HD">
+ <title>ANTENNA Westerns (rus1)  (Russian) (Movies)</title>
+ <desc>ANTENNAWesterns.ru@HD</desc>
  </programme>
  <channel id="ApsuaTV.ge@SD">
  <display-name>Apsua TV (1080p) (rus1)  (Russian) (General)</display-name>
@@ -54963,6 +55320,13 @@
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Belgorod24.ru@SD">
  <title>Belgorod 24 (1080p) (rus1)  (Russian) (General)</title>
  <desc>Belgorod24.ru@SD</desc>
+ </programme>
+ <channel id="BelsatTV.pl@SD">
+ <display-name>Belsat TV (576i) (rus1)  (Russian) (General)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="BelsatTV.pl@SD">
+ <title>Belsat TV (576i) (rus1)  (Russian) (General)</title>
+ <desc>BelsatTV.pl@SD</desc>
  </programme>
  <channel id="BigAsia.ru@SD">
  <display-name>Big Asia (720p) (rus1)  (Russian) (Undefined)</display-name>
@@ -55252,10 +55616,10 @@
  <desc>ChannelOne.ru@SD</desc>
  </programme>
  <channel id="ChannelOne.ru@Europa">
- <display-name>Channel One (Russia) Europa (480p) (rus1)  (Russian) (General)</display-name>
+ <display-name>Channel One (Russia) Europa (1080p) (rus1)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="ChannelOne.ru@Europa">
- <title>Channel One (Russia) Europa (480p) (rus1)  (Russian) (General)</title>
+ <title>Channel One (Russia) Europa (1080p) (rus1)  (Russian) (General)</title>
  <desc>ChannelOne.ru@Europa</desc>
  </programme>
  <channel id="ChannelOne.ru@HD">
@@ -55938,199 +56302,199 @@
  <desc>Home4K.ru@SD</desc>
  </programme>
  <channel id="HopeChannelRussia.ru@SD">
- <display-name>Hope Channel Russia (720p) (rus1)  (Russian) (Religious)</display-name>
+ <display-name>Hope Channel Russia (720p) (rus2)  (Russian) (Religious)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="HopeChannelRussia.ru@SD">
- <title>Hope Channel Russia (720p) (rus1)  (Russian) (Religious)</title>
+ <title>Hope Channel Russia (720p) (rus2)  (Russian) (Religious)</title>
  <desc>HopeChannelRussia.ru@SD</desc>
  </programme>
  <channel id="HorosheeKino.ru@SD">
- <display-name>Horoshee Kino (720p) (rus1)  (Russian) (Movies)</display-name>
+ <display-name>Horoshee Kino (720p) (rus2)  (Russian) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="HorosheeKino.ru@SD">
- <title>Horoshee Kino (720p) (rus1)  (Russian) (Movies)</title>
+ <title>Horoshee Kino (720p) (rus2)  (Russian) (Movies)</title>
  <desc>HorosheeKino.ru@SD</desc>
  </programme>
  <channel id="HuzurTV.ru@SD">
- <display-name>Huzur TV (1080p) [Not 24/7] (rus1)  (Russian) (Religious)</display-name>
+ <display-name>Huzur TV (1080p) [Not 24/7] (rus2)  (Russian) (Religious)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="HuzurTV.ru@SD">
- <title>Huzur TV (1080p) [Not 24/7] (rus1)  (Russian) (Religious)</title>
+ <title>Huzur TV (1080p) [Not 24/7] (rus2)  (Russian) (Religious)</title>
  <desc>HuzurTV.ru@SD</desc>
  </programme>
  <channel id="IllusionPlus.ru@SD">
- <display-name>Illusion+ (576p) (rus1)  (Russian) (Movies)</display-name>
+ <display-name>Illusion+ (576p) (rus2)  (Russian) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="IllusionPlus.ru@SD">
- <title>Illusion+ (576p) (rus1)  (Russian) (Movies)</title>
+ <title>Illusion+ (576p) (rus2)  (Russian) (Movies)</title>
  <desc>IllusionPlus.ru@SD</desc>
  </programme>
  <channel id="India.ru@SD">
- <display-name>India (576p) (rus1)  (Russian) (Entertainment)</display-name>
+ <display-name>India (576p) (rus2)  (Russian) (Entertainment)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="India.ru@SD">
- <title>India (576p) (rus1)  (Russian) (Entertainment)</title>
+ <title>India (576p) (rus2)  (Russian) (Entertainment)</title>
  <desc>India.ru@SD</desc>
  </programme>
  <channel id="IndiyskoyeKino.ru@SD">
- <display-name>Indiyskoye Kino (1080p) (rus1)  (Russian) (Movies)</display-name>
+ <display-name>Indiyskoye Kino (1080p) (rus2)  (Russian) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="IndiyskoyeKino.ru@SD">
- <title>Indiyskoye Kino (1080p) (rus1)  (Russian) (Movies)</title>
+ <title>Indiyskoye Kino (1080p) (rus2)  (Russian) (Movies)</title>
  <desc>IndiyskoyeKino.ru@SD</desc>
  </programme>
  <channel id="Ingushetia.ru@SD">
- <display-name>Ingushetia (1080p) (rus1)  (Russian) (General)</display-name>
+ <display-name>Ingushetia (1080p) (rus2)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Ingushetia.ru@SD">
- <title>Ingushetia (1080p) (rus1)  (Russian) (General)</title>
+ <title>Ingushetia (1080p) (rus2)  (Russian) (General)</title>
  <desc>Ingushetia.ru@SD</desc>
  </programme>
  <channel id="InterPlus.ua@HD">
- <display-name>Inter+ HD (rus1)  (Russian) (General)</display-name>
+ <display-name>Inter+ HD (rus2)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="InterPlus.ua@HD">
- <title>Inter+ HD (rus1)  (Russian) (General)</title>
+ <title>Inter+ HD (rus2)  (Russian) (General)</title>
  <desc>InterPlus.ua@HD</desc>
  </programme>
  <channel id="InvestigationDiscovery.ru@SD">
- <display-name>Investigation Discovery (Russia) (1080p) (rus1)  (Russian) (Documentary)</display-name>
+ <display-name>Investigation Discovery (Russia) (1080p) (rus2)  (Russian) (Documentary)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="InvestigationDiscovery.ru@SD">
- <title>Investigation Discovery (Russia) (1080p) (rus1)  (Russian) (Documentary)</title>
+ <title>Investigation Discovery (Russia) (1080p) (rus2)  (Russian) (Documentary)</title>
  <desc>InvestigationDiscovery.ru@SD</desc>
  </programme>
  <channel id="Istoki.ru@SD">
- <display-name>Istoki (1080p) (rus1)  (Russian) (General)</display-name>
+ <display-name>Istoki (1080p) (rus2)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Istoki.ru@SD">
- <title>Istoki (1080p) (rus1)  (Russian) (General)</title>
+ <title>Istoki (1080p) (rus2)  (Russian) (General)</title>
  <desc>Istoki.ru@SD</desc>
  </programme>
  <channel id="Istoriya.ru@SD">
- <display-name>Istoriya (576p) (rus1)  (Russian) (Documentary)</display-name>
+ <display-name>Istoriya (576p) (rus2)  (Russian) (Documentary)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Istoriya.ru@SD">
- <title>Istoriya (576p) (rus1)  (Russian) (Documentary)</title>
+ <title>Istoriya (576p) (rus2)  (Russian) (Documentary)</title>
  <desc>Istoriya.ru@SD</desc>
  </programme>
  <channel id="Izvestia.ru@SD">
- <display-name>Izvestia (1080p) (rus1)  (Russian) (News)</display-name>
+ <display-name>Izvestia (1080p) (rus2)  (Russian) (News)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Izvestia.ru@SD">
- <title>Izvestia (1080p) (rus1)  (Russian) (News)</title>
+ <title>Izvestia (1080p) (rus2)  (Russian) (News)</title>
  <desc>Izvestia.ru@SD</desc>
  </programme>
  <channel id="JibekJoly.kz@SD">
- <display-name>Jibek Joly (576p) (rus1)  (Russian) (General)</display-name>
+ <display-name>Jibek Joly (576p) (rus2)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="JibekJoly.kz@SD">
- <title>Jibek Joly (576p) (rus1)  (Russian) (General)</title>
+ <title>Jibek Joly (576p) (rus2)  (Russian) (General)</title>
  <desc>JibekJoly.kz@SD</desc>
  </programme>
  <channel id="JibekJoly.kz@HD">
- <display-name>Jibek Joly HD (1080p) (rus1)  (Russian) (General)</display-name>
+ <display-name>Jibek Joly HD (1080p) (rus2)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="JibekJoly.kz@HD">
- <title>Jibek Joly HD (1080p) (rus1)  (Russian) (General)</title>
+ <title>Jibek Joly HD (1080p) (rus2)  (Russian) (General)</title>
  <desc>JibekJoly.kz@HD</desc>
  </programme>
  <channel id="KapitanFantastika.ru@SD">
- <display-name>Kapitan Fantastika (1080p) (rus1)  (Russian) (Kids)</display-name>
+ <display-name>Kapitan Fantastika (1080p) (rus2)  (Russian) (Kids)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="KapitanFantastika.ru@SD">
- <title>Kapitan Fantastika (1080p) (rus1)  (Russian) (Kids)</title>
+ <title>Kapitan Fantastika (1080p) (rus2)  (Russian) (Kids)</title>
  <desc>KapitanFantastika.ru@SD</desc>
  </programme>
  <channel id="Kavkaz24.ru@SD">
- <display-name>Kavkaz 24 (576p) (rus1)  (Russian) (General)</display-name>
+ <display-name>Kavkaz 24 (576p) (rus2)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Kavkaz24.ru@SD">
- <title>Kavkaz 24 (576p) (rus1)  (Russian) (General)</title>
+ <title>Kavkaz 24 (576p) (rus2)  (Russian) (General)</title>
  <desc>Kavkaz24.ru@SD</desc>
  </programme>
  <channel id="KentronTV.am@SD">
- <display-name>Kentron TV (1080p) (rus1)  (Russian) (General)</display-name>
+ <display-name>Kentron TV (1080p) (rus2)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="KentronTV.am@SD">
- <title>Kentron TV (1080p) (rus1)  (Russian) (General)</title>
+ <title>Kentron TV (1080p) (rus2)  (Russian) (General)</title>
  <desc>KentronTV.am@SD</desc>
  </programme>
  <channel id="Khabar.kz@SD">
- <display-name>Khabar (576p) (rus1)  (Russian) (General)</display-name>
+ <display-name>Khabar (576p) (rus2)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Khabar.kz@SD">
- <title>Khabar (576p) (rus1)  (Russian) (General)</title>
+ <title>Khabar (576p) (rus2)  (Russian) (General)</title>
  <desc>Khabar.kz@SD</desc>
  </programme>
  <channel id="KHL.ru@SD">
- <display-name>KHL (720p) (rus1)  (Russian) (Sports)</display-name>
+ <display-name>KHL (720p) (rus2)  (Russian) (Sports)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="KHL.ru@SD">
- <title>KHL (720p) (rus1)  (Russian) (Sports)</title>
+ <title>KHL (720p) (rus2)  (Russian) (Sports)</title>
  <desc>KHL.ru@SD</desc>
  </programme>
  <channel id="KidZoneMax.ee@SD">
- <display-name>KidZone Max SD (1080p) [Geo-blocked] (rus1)  (Russian) (Kids)</display-name>
+ <display-name>KidZone Max SD (1080p) [Geo-blocked] (rus2)  (Russian) (Kids)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="KidZoneMax.ee@SD">
- <title>KidZone Max SD (1080p) [Geo-blocked] (rus1)  (Russian) (Kids)</title>
+ <title>KidZone Max SD (1080p) [Geo-blocked] (rus2)  (Russian) (Kids)</title>
  <desc>KidZoneMax.ee@SD</desc>
  </programme>
  <channel id="Kineko.ru@SD">
- <display-name>Kineko (1080p) (rus1)  (Russian) (Movies)</display-name>
+ <display-name>Kineko (1080p) (rus2)  (Russian) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Kineko.ru@SD">
- <title>Kineko (1080p) (rus1)  (Russian) (Movies)</title>
+ <title>Kineko (1080p) (rus2)  (Russian) (Movies)</title>
  <desc>Kineko.ru@SD</desc>
  </programme>
  <channel id="Kineko.ru@HD">
- <display-name>Kineko HD (1080p) (rus1)  (Russian) (Movies)</display-name>
+ <display-name>Kineko HD (1080p) (rus2)  (Russian) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Kineko.ru@HD">
- <title>Kineko HD (1080p) (rus1)  (Russian) (Movies)</title>
+ <title>Kineko HD (1080p) (rus2)  (Russian) (Movies)</title>
  <desc>Kineko.ru@HD</desc>
  </programme>
  <channel id="Kino1.ru@International">
- <display-name>Kino 1 (Russia) [Not 24/7] (rus1)  (Russian) (Movies)</display-name>
+ <display-name>Kino 1 (Russia) [Not 24/7] (rus2)  (Russian) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Kino1.ru@International">
- <title>Kino 1 (Russia) [Not 24/7] (rus1)  (Russian) (Movies)</title>
+ <title>Kino 1 (Russia) [Not 24/7] (rus2)  (Russian) (Movies)</title>
  <desc>Kino1.ru@International</desc>
  </programme>
  <channel id="Kino1.ua@SD">
- <display-name>Kino 1 (Ukraine) (1080p) (rus1)  (Russian) (Movies)</display-name>
+ <display-name>Kino 1 (Ukraine) (1080p) (rus2)  (Russian) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Kino1.ua@SD">
- <title>Kino 1 (Ukraine) (1080p) (rus1)  (Russian) (Movies)</title>
+ <title>Kino 1 (Ukraine) (1080p) (rus2)  (Russian) (Movies)</title>
  <desc>Kino1.ua@SD</desc>
  </programme>
  <channel id="Kino2.ua@SD">
- <display-name>Kino 2 (1080p) (rus1)  (Russian) (Movies)</display-name>
+ <display-name>Kino 2 (1080p) (rus2)  (Russian) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Kino2.ua@SD">
- <title>Kino 2 (1080p) (rus1)  (Russian) (Movies)</title>
+ <title>Kino 2 (1080p) (rus2)  (Russian) (Movies)</title>
  <desc>Kino2.ua@SD</desc>
  </programme>
  <channel id="Kino24.ru@SD">
- <display-name>Kino 24 (720p) (rus1)  (Russian) (Movies)</display-name>
+ <display-name>Kino 24 (720p) (rus2)  (Russian) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Kino24.ru@SD">
- <title>Kino 24 (720p) (rus1)  (Russian) (Movies)</title>
+ <title>Kino 24 (720p) (rus2)  (Russian) (Movies)</title>
  <desc>Kino24.ru@SD</desc>
  </programme>
  <channel id="KinoTV.ru@SD">
- <display-name>Kino TV (720p) (rus1)  (Russian) (Movies)</display-name>
+ <display-name>Kino TV (720p) (rus2)  (Russian) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="KinoTV.ru@SD">
- <title>Kino TV (720p) (rus1)  (Russian) (Movies)</title>
+ <title>Kino TV (720p) (rus2)  (Russian) (Movies)</title>
  <desc>KinoTV.ru@SD</desc>
  </programme>
  <channel id="KinoTV.ru@HD">
- <display-name>Kino TV HD (1080p) (rus1)  (Russian) (Movies)</display-name>
+ <display-name>Kino TV HD (1080p) (rus2)  (Russian) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="KinoTV.ru@HD">
- <title>Kino TV HD (1080p) (rus1)  (Russian) (Movies)</title>
+ <title>Kino TV HD (1080p) (rus2)  (Russian) (Movies)</title>
  <desc>KinoTV.ru@HD</desc>
  </programme>
  <channel id="KinoBoevik.kz@SD">
@@ -57548,220 +57912,220 @@
  <desc>RTN.us@SD</desc>
  </programme>
  <channel id="RTRPlaneta.ru@CIS">
- <display-name>RTR-Planeta (720p) [Geo-blocked] (rus2)  (Russian) (General)</display-name>
+ <display-name>RTR-Planeta (720p) [Geo-blocked] (rus3)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RTRPlaneta.ru@CIS">
- <title>RTR-Planeta (720p) [Geo-blocked] (rus2)  (Russian) (General)</title>
+ <title>RTR-Planeta (720p) [Geo-blocked] (rus3)  (Russian) (General)</title>
  <desc>RTRPlaneta.ru@CIS</desc>
  </programme>
  <channel id="RTRPlaneta.ru@Asia">
- <display-name>RTR-Planeta Asia (576p) (rus2)  (Russian) (General)</display-name>
+ <display-name>RTR-Planeta Asia (576p) (rus3)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RTRPlaneta.ru@Asia">
- <title>RTR-Planeta Asia (576p) (rus2)  (Russian) (General)</title>
+ <title>RTR-Planeta Asia (576p) (rus3)  (Russian) (General)</title>
  <desc>RTRPlaneta.ru@Asia</desc>
  </programme>
  <channel id="RTRPlaneta.ru@Europe">
- <display-name>RTR-Planeta Europe (720p) [Geo-blocked] (rus2)  (Russian) (General)</display-name>
+ <display-name>RTR-Planeta Europe (720p) [Geo-blocked] (rus3)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RTRPlaneta.ru@Europe">
- <title>RTR-Planeta Europe (720p) [Geo-blocked] (rus2)  (Russian) (General)</title>
+ <title>RTR-Planeta Europe (720p) [Geo-blocked] (rus3)  (Russian) (General)</title>
  <desc>RTRPlaneta.ru@Europe</desc>
  </programme>
  <channel id="RTVi.ru@SD">
- <display-name>RTVi (576p) (rus2)  (Russian) (General)</display-name>
+ <display-name>RTVi (576p) (rus3)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RTVi.ru@SD">
- <title>RTVi (576p) (rus2)  (Russian) (General)</title>
+ <title>RTVi (576p) (rus3)  (Russian) (General)</title>
  <desc>RTVi.ru@SD</desc>
  </programme>
  <channel id="RTViUS.us@SD">
- <display-name>RTVi US (1080p) (rus2)  (Russian) (General)</display-name>
+ <display-name>RTVi US (1080p) (rus3)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RTViUS.us@SD">
- <title>RTVi US (1080p) (rus2)  (Russian) (General)</title>
+ <title>RTVi US (1080p) (rus3)  (Russian) (General)</title>
  <desc>RTViUS.us@SD</desc>
  </programme>
  <channel id="RUTV.ru@SD">
- <display-name>RU.TV (1080p) (rus2)  (Russian) (Music)</display-name>
+ <display-name>RU.TV (1080p) (rus3)  (Russian) (Music)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RUTV.ru@SD">
- <title>RU.TV (1080p) (rus2)  (Russian) (Music)</title>
+ <title>RU.TV (1080p) (rus3)  (Russian) (Music)</title>
  <desc>RUTV.ru@SD</desc>
  </programme>
  <channel id="RUTVKids.ru@SD">
- <display-name>RU.TV Kids (720p) (rus2)  (Russian) (Kids)</display-name>
+ <display-name>RU.TV Kids (720p) (rus3)  (Russian) (Kids)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RUTVKids.ru@SD">
- <title>RU.TV Kids (720p) (rus2)  (Russian) (Kids)</title>
+ <title>RU.TV Kids (720p) (rus3)  (Russian) (Kids)</title>
  <desc>RUTVKids.ru@SD</desc>
  </programme>
  <channel id="Rus.ru@SD">
- <display-name>Rus (576p) (rus2)  (Russian) (Undefined)</display-name>
+ <display-name>Rus (576p) (rus3)  (Russian) (Undefined)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Rus.ru@SD">
- <title>Rus (576p) (rus2)  (Russian) (Undefined)</title>
+ <title>Rus (576p) (rus3)  (Russian) (Undefined)</title>
  <desc>Rus.ru@SD</desc>
  </programme>
  <channel id="Russia1.ru@SD">
- <display-name>Russia-1 (1080p) (rus2)  (Russian) (General)</display-name>
+ <display-name>Russia-1 (1080p) (rus3)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Russia1.ru@SD">
- <title>Russia-1 (1080p) (rus2)  (Russian) (General)</title>
+ <title>Russia-1 (1080p) (rus3)  (Russian) (General)</title>
  <desc>Russia1.ru@SD</desc>
  </programme>
  <channel id="Russia1.ru@Plus1">
- <display-name>Russia-1 +1 (1080p) (rus2)  (Russian) (General)</display-name>
+ <display-name>Russia-1 +1 (1080p) (rus3)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Russia1.ru@Plus1">
- <title>Russia-1 +1 (1080p) (rus2)  (Russian) (General)</title>
+ <title>Russia-1 +1 (1080p) (rus3)  (Russian) (General)</title>
  <desc>Russia1.ru@Plus1</desc>
  </programme>
  <channel id="Russia1.ru@Plus2">
- <display-name>Russia-1 +2 (1080p) (rus2)  (Russian) (General)</display-name>
+ <display-name>Russia-1 +2 (1080p) (rus3)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Russia1.ru@Plus2">
- <title>Russia-1 +2 (1080p) (rus2)  (Russian) (General)</title>
+ <title>Russia-1 +2 (1080p) (rus3)  (Russian) (General)</title>
  <desc>Russia1.ru@Plus2</desc>
  </programme>
  <channel id="Russia1.ru@Plus3">
- <display-name>Russia-1 +3 (1080p) (rus2)  (Russian) (General)</display-name>
+ <display-name>Russia-1 +3 (1080p) (rus3)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Russia1.ru@Plus3">
- <title>Russia-1 +3 (1080p) (rus2)  (Russian) (General)</title>
+ <title>Russia-1 +3 (1080p) (rus3)  (Russian) (General)</title>
  <desc>Russia1.ru@Plus3</desc>
  </programme>
  <channel id="Russia1.ru@Plus4">
- <display-name>Russia-1 +4 (1080p) (rus2)  (Russian) (General)</display-name>
+ <display-name>Russia-1 +4 (1080p) (rus3)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Russia1.ru@Plus4">
- <title>Russia-1 +4 (1080p) (rus2)  (Russian) (General)</title>
+ <title>Russia-1 +4 (1080p) (rus3)  (Russian) (General)</title>
  <desc>Russia1.ru@Plus4</desc>
  </programme>
  <channel id="Russia1.ru@Plus5">
- <display-name>Russia-1 +5 (1080p) (rus2)  (Russian) (General)</display-name>
+ <display-name>Russia-1 +5 (1080p) (rus3)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Russia1.ru@Plus5">
- <title>Russia-1 +5 (1080p) (rus2)  (Russian) (General)</title>
+ <title>Russia-1 +5 (1080p) (rus3)  (Russian) (General)</title>
  <desc>Russia1.ru@Plus5</desc>
  </programme>
  <channel id="Russia1.ru@Plus6">
- <display-name>Russia-1 +6 (1080p) (rus2)  (Russian) (General)</display-name>
+ <display-name>Russia-1 +6 (1080p) (rus3)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Russia1.ru@Plus6">
- <title>Russia-1 +6 (1080p) (rus2)  (Russian) (General)</title>
+ <title>Russia-1 +6 (1080p) (rus3)  (Russian) (General)</title>
  <desc>Russia1.ru@Plus6</desc>
  </programme>
  <channel id="Russia1.ru@Plus7">
- <display-name>Russia-1 +7 (1080p) (rus2)  (Russian) (General)</display-name>
+ <display-name>Russia-1 +7 (1080p) (rus3)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Russia1.ru@Plus7">
- <title>Russia-1 +7 (1080p) (rus2)  (Russian) (General)</title>
+ <title>Russia-1 +7 (1080p) (rus3)  (Russian) (General)</title>
  <desc>Russia1.ru@Plus7</desc>
  </programme>
  <channel id="Russia1.ru@Plus8">
- <display-name>Russia-1 +8 (1080p) (rus2)  (Russian) (General)</display-name>
+ <display-name>Russia-1 +8 (1080p) (rus3)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Russia1.ru@Plus8">
- <title>Russia-1 +8 (1080p) (rus2)  (Russian) (General)</title>
+ <title>Russia-1 +8 (1080p) (rus3)  (Russian) (General)</title>
  <desc>Russia1.ru@Plus8</desc>
  </programme>
  <channel id="Russia1.ru@Plus9">
- <display-name>Russia-1 +9 (1080p) (rus2)  (Russian) (General)</display-name>
+ <display-name>Russia-1 +9 (1080p) (rus3)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Russia1.ru@Plus9">
- <title>Russia-1 +9 (1080p) (rus2)  (Russian) (General)</title>
+ <title>Russia-1 +9 (1080p) (rus3)  (Russian) (General)</title>
  <desc>Russia1.ru@Plus9</desc>
  </programme>
  <channel id="Russia1.ru@HD">
- <display-name>Russia-1 HD (1080p) (rus2)  (Russian) (General)</display-name>
+ <display-name>Russia-1 HD (1080p) (rus3)  (Russian) (General)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Russia1.ru@HD">
- <title>Russia-1 HD (1080p) (rus2)  (Russian) (General)</title>
+ <title>Russia-1 HD (1080p) (rus3)  (Russian) (General)</title>
  <desc>Russia1.ru@HD</desc>
  </programme>
  <channel id="Russia24.ru@SD">
- <display-name>Russia-24 (1080p) (rus2)  (Russian) (News)</display-name>
+ <display-name>Russia-24 (1080p) (rus3)  (Russian) (News)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Russia24.ru@SD">
- <title>Russia-24 (1080p) (rus2)  (Russian) (News)</title>
+ <title>Russia-24 (1080p) (rus3)  (Russian) (News)</title>
  <desc>Russia24.ru@SD</desc>
  </programme>
  <channel id="Russia24.ru@HD">
- <display-name>Russia-24 HD (1080p) (rus2)  (Russian) (News)</display-name>
+ <display-name>Russia-24 HD (1080p) (rus3)  (Russian) (News)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="Russia24.ru@HD">
- <title>Russia-24 HD (1080p) (rus2)  (Russian) (News)</title>
+ <title>Russia-24 HD (1080p) (rus3)  (Russian) (News)</title>
  <desc>Russia24.ru@HD</desc>
  </programme>
  <channel id="RussiaK.ru@SD">
- <display-name>Russia-K (576p) (rus2)  (Russian) (Culture)</display-name>
+ <display-name>Russia-K (576p) (rus3)  (Russian) (Culture)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RussiaK.ru@SD">
- <title>Russia-K (576p) (rus2)  (Russian) (Culture)</title>
+ <title>Russia-K (576p) (rus3)  (Russian) (Culture)</title>
  <desc>RussiaK.ru@SD</desc>
  </programme>
  <channel id="RussiaK.ru@Plus2">
- <display-name>Russia-K +2 (1080p) (rus2)  (Russian) (Culture)</display-name>
+ <display-name>Russia-K +2 (1080p) (rus3)  (Russian) (Culture)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RussiaK.ru@Plus2">
- <title>Russia-K +2 (1080p) (rus2)  (Russian) (Culture)</title>
+ <title>Russia-K +2 (1080p) (rus3)  (Russian) (Culture)</title>
  <desc>RussiaK.ru@Plus2</desc>
  </programme>
  <channel id="RussiaK.ru@Plus4">
- <display-name>Russia-K +4 (1080p) (rus2)  (Russian) (Culture)</display-name>
+ <display-name>Russia-K +4 (1080p) (rus3)  (Russian) (Culture)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RussiaK.ru@Plus4">
- <title>Russia-K +4 (1080p) (rus2)  (Russian) (Culture)</title>
+ <title>Russia-K +4 (1080p) (rus3)  (Russian) (Culture)</title>
  <desc>RussiaK.ru@Plus4</desc>
  </programme>
  <channel id="RussiaK.ru@Plus7">
- <display-name>Russia-K +7 (1080p) (rus2)  (Russian) (Culture)</display-name>
+ <display-name>Russia-K +7 (1080p) (rus3)  (Russian) (Culture)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RussiaK.ru@Plus7">
- <title>Russia-K +7 (1080p) (rus2)  (Russian) (Culture)</title>
+ <title>Russia-K +7 (1080p) (rus3)  (Russian) (Culture)</title>
  <desc>RussiaK.ru@Plus7</desc>
  </programme>
  <channel id="RussiaK.ru@HD">
- <display-name>Russia-K HD (1080p) (rus2)  (Russian) (Culture)</display-name>
+ <display-name>Russia-K HD (1080p) (rus3)  (Russian) (Culture)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RussiaK.ru@HD">
- <title>Russia-K HD (1080p) (rus2)  (Russian) (Culture)</title>
+ <title>Russia-K HD (1080p) (rus3)  (Russian) (Culture)</title>
  <desc>RussiaK.ru@HD</desc>
  </programme>
  <channel id="RussianExtreme.ru@SD">
- <display-name>Russian Extreme (576p) (rus2)  (Russian) (Sports)</display-name>
+ <display-name>Russian Extreme (576p) (rus3)  (Russian) (Sports)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RussianExtreme.ru@SD">
- <title>Russian Extreme (576p) (rus2)  (Russian) (Sports)</title>
+ <title>Russian Extreme (576p) (rus3)  (Russian) (Sports)</title>
  <desc>RussianExtreme.ru@SD</desc>
  </programme>
  <channel id="RussianMusicBox.ru@SD">
- <display-name>Russian MusicBox (576p) (rus2)  (Russian) (Music)</display-name>
+ <display-name>Russian MusicBox (576p) (rus3)  (Russian) (Music)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RussianMusicBox.ru@SD">
- <title>Russian MusicBox (576p) (rus2)  (Russian) (Music)</title>
+ <title>Russian MusicBox (576p) (rus3)  (Russian) (Music)</title>
  <desc>RussianMusicBox.ru@SD</desc>
  </programme>
  <channel id="RusskiyBestseller.ru@SD">
- <display-name>Russkiy Bestseller (576p) (rus2)  (Russian) (Movies)</display-name>
+ <display-name>Russkiy Bestseller (576p) (rus3)  (Russian) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RusskiyBestseller.ru@SD">
- <title>Russkiy Bestseller (576p) (rus2)  (Russian) (Movies)</title>
+ <title>Russkiy Bestseller (576p) (rus3)  (Russian) (Movies)</title>
  <desc>RusskiyBestseller.ru@SD</desc>
  </programme>
  <channel id="RusskiyDetektiv.ru@SD">
- <display-name>Russkiy Detektiv (576p) (rus2)  (Russian) (Movies)</display-name>
+ <display-name>Russkiy Detektiv (576p) (rus3)  (Russian) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RusskiyDetektiv.ru@SD">
- <title>Russkiy Detektiv (576p) (rus2)  (Russian) (Movies)</title>
+ <title>Russkiy Detektiv (576p) (rus3)  (Russian) (Movies)</title>
  <desc>RusskiyDetektiv.ru@SD</desc>
  </programme>
  <channel id="RusskiyIllusion.ru@SD">
- <display-name>Russkiy Illusion (576p) (rus2)  (Russian) (Movies)</display-name>
+ <display-name>Russkiy Illusion (576p) (rus3)  (Russian) (Movies)</display-name>
  </channel>
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="RusskiyIllusion.ru@SD">
- <title>Russkiy Illusion (576p) (rus2)  (Russian) (Movies)</title>
+ <title>Russkiy Illusion (576p) (rus3)  (Russian) (Movies)</title>
  <desc>RusskiyIllusion.ru@SD</desc>
  </programme>
  <channel id="Russkiyroman.ru@SD">
@@ -59324,6 +59688,13 @@
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="BamBarBiaTV.ua@SD">
  <title>BamBarBia.TV (720p) [Not 24/7] (ukr1)  (Ukrainian) (Travel)</title>
  <desc>BamBarBiaTV.ua@SD</desc>
+ </programme>
+ <channel id="BelsatTV.pl@SD">
+ <display-name>Belsat TV (576i) (ukr1)  (Ukrainian) (General)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="BelsatTV.pl@SD">
+ <title>Belsat TV (576i) (ukr1)  (Ukrainian) (General)</title>
+ <desc>BelsatTV.pl@SD</desc>
  </programme>
  <channel id="Bigudi.ua@SD">
  <display-name>Bigudi (576p) (ukr1)  (Ukrainian) (Undefined)</display-name>
@@ -61109,6 +61480,13 @@
  <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="FightBox.nl@Poland">
  <title>FightBox Poland (576i) (pol1)  (Polish) (Sports)</title>
  <desc>FightBox.nl@Poland</desc>
+ </programme>
+ <channel id="FilmMania.hu@Poland">
+ <display-name>Film Mania Poland (pol1)  (Polish) (Movies)</display-name>
+ </channel>
+ <programme start="20261206000000 +0000" stop="20261208000000 +0000" channel="FilmMania.hu@Poland">
+ <title>Film Mania Poland (pol1)  (Polish) (Movies)</title>
+ <desc>FilmMania.hu@Poland</desc>
  </programme>
  <channel id="FILMBOXPlusComedy.pl@Poland">
  <display-name>FILMBOX+ Comedy (720p) (pol1)  (Polish) (Movies)</display-name>
