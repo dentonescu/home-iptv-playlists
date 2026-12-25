@@ -406,12 +406,12 @@
  <title>A&amp;E (1080p) (eng1)  (English) (Entertainment)</title>
  <desc>AE.us@East</desc>
  </programme>
- <channel id="AbanteTV.ph@HD">
- <display-name>Abante TV (1080p) (eng1)  (English) (News)</display-name>
+ <channel id="AbanteNewsTV.ph@HD">
+ <display-name>Abante News TV (1080p) (eng1)  (English) (News)</display-name>
  </channel>
- <programme start="20261224000000 +0000" stop="20261226000000 +0000" channel="AbanteTV.ph@HD">
- <title>Abante TV (1080p) (eng1)  (English) (News)</title>
- <desc>AbanteTV.ph@HD</desc>
+ <programme start="20261224000000 +0000" stop="20261226000000 +0000" channel="AbanteNewsTV.ph@HD">
+ <title>Abante News TV (1080p) (eng1)  (English) (News)</title>
+ <desc>AbanteNewsTV.ph@HD</desc>
  </programme>
  <channel id="ABC.us@East">
  <display-name>ABC (1080p) (eng1)  (English) (General)</display-name>
@@ -18543,6 +18543,20 @@
  <title>TLC (Hungary) (eng12)  (English) (Lifestyle)</title>
  <desc>TLC.hu@SD</desc>
  </programme>
+ <channel id="TLC.in@SD">
+ <display-name>TLC (India) (576p) (eng12)  (English) (Lifestyle)</display-name>
+ </channel>
+ <programme start="20261224000000 +0000" stop="20261226000000 +0000" channel="TLC.in@SD">
+ <title>TLC (India) (576p) (eng12)  (English) (Lifestyle)</title>
+ <desc>TLC.in@SD</desc>
+ </programme>
+ <channel id="TLC.in@HD">
+ <display-name>TLC (India) HD (1080p) (eng12)  (English) (Lifestyle)</display-name>
+ </channel>
+ <programme start="20261224000000 +0000" stop="20261226000000 +0000" channel="TLC.in@HD">
+ <title>TLC (India) HD (1080p) (eng12)  (English) (Lifestyle)</title>
+ <desc>TLC.in@HD</desc>
+ </programme>
  <channel id="TLC.us@East">
  <display-name>TLC (United States) (1080p) (eng12)  (English) (Lifestyle)</display-name>
  </channel>
@@ -19783,17 +19797,17 @@
  <desc>VegasLifeTV.us@HD</desc>
  </programme>
  <channel id="VenusHD.pk@SD">
- <display-name>Venus HD (1080p) (eng12)  (English) (Undefined)</display-name>
+ <display-name>Venus HD (1080p) (eng13)  (English) (Undefined)</display-name>
  </channel>
  <programme start="20261224000000 +0000" stop="20261226000000 +0000" channel="VenusHD.pk@SD">
- <title>Venus HD (1080p) (eng12)  (English) (Undefined)</title>
+ <title>Venus HD (1080p) (eng13)  (English) (Undefined)</title>
  <desc>VenusHD.pk@SD</desc>
  </programme>
  <channel id="Vevo2K.us@SD">
- <display-name>Vevo 2K (1080p) (eng12)  (English) (Music)</display-name>
+ <display-name>Vevo 2K (1080p) (eng13)  (English) (Music)</display-name>
  </channel>
  <programme start="20261224000000 +0000" stop="20261226000000 +0000" channel="Vevo2K.us@SD">
- <title>Vevo 2K (1080p) (eng12)  (English) (Music)</title>
+ <title>Vevo 2K (1080p) (eng13)  (English) (Music)</title>
  <desc>Vevo2K.us@SD</desc>
  </programme>
  <channel id="Vevo70s.us@SD">
@@ -20070,10 +20084,10 @@
  <desc>WACX551.us@SD</desc>
  </programme>
  <channel id="WaffiTV.ng@SD">
- <display-name>Waffi TV (240p) (eng13)  (English) (General)</display-name>
+ <display-name>Waffi TV (1080p) (eng13)  (English) (General)</display-name>
  </channel>
  <programme start="20261224000000 +0000" stop="20261226000000 +0000" channel="WaffiTV.ng@SD">
- <title>Waffi TV (240p) (eng13)  (English) (General)</title>
+ <title>Waffi TV (1080p) (eng13)  (English) (General)</title>
  <desc>WaffiTV.ng@SD</desc>
  </programme>
  <channel id="WairarapaTV.nz@SD">
